@@ -1,68 +1,31 @@
 ---
+layout: archive
+title: About me
 permalink: /
-title: "Hi there!"
-excerpt: "About me"
 author_profile: true
+excerpt: Academic profile of Ahmad Hakiim Jamaluddin
 redirect_from:
-  - /about/
-  - /about.html
+- /about/
+- /about.html
 ---
 
-Hello! I am Hakiim Jamaluddin, a Senior Lecturer in Statistics & Data Science at Universiti Putra Malaysia (UPM). I recently completed my PhD in Mathematics & Statistics at UNSW Sydney, Australia. During my doctoral studies, I had the privilege of training in the UNSW Statistical Computing lab at the UNSW Data Science Hub (uDASH), where I was deeply grateful to be advised by Professor [Scott Sisson](https://web.maths.unsw.edu.au/~scott/Welcome.html) and Dr. [Boris Beranger](https://www.borisberanger.com).
+{% include base_path %}
 
-Beyond academia, I am an avid evening runner, a devoted flat-white enthusiast, and an occasional table-tennis player.
+<link rel="stylesheet" href="{{ base_path }}/assets/css/academic-pages.css">
 
-> *"When I was young, I admired clever people. Now that I am old, I admire kind people."* — Abraham Joshua Heschel
-
-### Recent Updates & Milestones
-
-#### 2026
-- **September**
-  - Honored to be appointed as a council member of the Institute of Statistics Malaysia (ISMy).
-  - Grateful to receive the Best Presenter Award at both the 19th National Statistics Seminar (ISMy) and the 33rd National Mathematics Symposium (PERSAMA).
-  - Had the privilege of delivering an invited talk at the 2nd National Conference on Data-Driven Modelling and Machine Learning Algorithms (MSORSM).
-- **August**
-  - Awarded a UPM research grant (Geran Inisiatif Putra Muda) to support research on *Adaptive Composite-Likelihood Symbolic Inference and Optimal Histogram Design for High-Dimensional Data*.
-  - Enjoyed facilitating a Statistics and Data Science activity session for SERATAS high school students during the INSPEM UPM Math Camp.
-- **July**
-  - Invited to deliver a plenary talk and judge at **INNOVATHON 2026** on [AI Transformation of Reward Culture & Quick-Win Projects](/innovathon_plenary2026/).
-  - Shared insights during a Data Science Trio-Seminar at the Department of Mathematics and Statistics, Malaysia.
-- **June**
-  - Delivered a pre-innovathon workshop on AI innovation for healthcare professionals at Hospital Tengku Permaisuri Norashikin, Malaysia.
-  - Guest lectured on *R for Data Science* at Universiti Teknologi MARA, Malaysia.
-- **May**
-  - Conducted a Data Analytics workshop at Kolej Dua Belas, UPM, and an AI Automation workshop at Hospital Dalat, Sarawak.
-- **April**
-  - Delivered guest lectures on symbolic data analysis and machine learning for healthcare analytics (featuring projects from Malaysia and Singapore) at Universitas Brawijaya, Indonesia.
-  - Conducted a workshop on symbolic data analysis via R at the International Summer Program, Faculty of Science and Technology, Universitas Airlangga, Indonesia.
-- **March**
-  - Co-authored the book [*Strategic Analytics in University Governance*](https://www.amazon.com/Strategic-Analytics-University-Governance-Intelligence-ebook/dp/B0GV39LVG6) with Shukor Sanim Mohd Fauzi and Ray Adderley JM Gining.
-  - Appointed as a visiting lecturer at the Department of Mathematics, Universitas Brawijaya, Indonesia, and as an external expert reviewer for the BS Health Data Science Programme at Health Services Academy, Pakistan.
-- **February**
-  - Serving as the Organising Chair for the [International Data Science Challenge (IDSC) 2026](https://idsc2026.github.io/), a collaborative effort between UPM and three Indonesian universities (Universitas Airlangga, Universitas Mulawarman, and Universitas Brawijaya).
-
-#### 2025
-- **December**
-  - Guest lectured on Health Data Science at the Department of Mathematics, Universitas Mulawarman, Indonesia.
-- **November**
-  - Delivered a [guest lecture on Machine Learning](https://www.instagram.com/statistics_unair/p/DQ9ZIgcj2Qo/?hl=en) at the Department of Mathematics, Universitas Airlangga, Indonesia.
-- **October**
-  - Honored with a Silver Medal Award at [X-CIPTA](https://sites.google.com/unimap.edu.my/xcipta) for collaborative work with Hospital Dalat and UPM.
-  - Began my journey as a [Senior Lecturer in Statistics & Data Science](https://science.upm.edu.my/jabatan/matematik_dan_statistik/staf_akademik-71360) at UPM.
-- **August**
-  - Delivered a talk and received the Best Presenter Award at the [7th ISM International Statistical Conference](https://www.ukm.my/ism/) in Malaysia.
-  - Initiated a meaningful collaboration on IT system development for Hospital Dalat, Malaysia.
-- **July**
-  - Facilitated a workshop on ShinyR dashboards via LLM at the [National Health Technology Assessment (NHTA) 2025 pre-conference workshop](https://mymahtas.moh.gov.my/index.php/nhta-conference-2025/preconference-tab-tab).
-  - Served as a Research Officer at the School of Mathematics & Statistics, UNSW Sydney, and successfully graduated with my PhD thesis (nominated for the Outstanding Thesis Award), a milestone I am deeply thankful for.
-- **May**
-  - Delivered a [guest lecture on Data Science](https://www.instagram.com/p/DJ8rfMwPuiy/?utm_source=ig_web_copy_link) at Universitas Airlangga, Indonesia, and initiated an inter-departmental collaboration between UPM and Universitas Airlangga.
-- **April**
-  - Represented NAIO AI Talent to discuss and validate the development of the Malaysian AI Literacy Framework and Guidelines, organised by the Ministry of Education (MOE), Malaysia.
-- **March**
-  - Appointed as the Education Sector Leader for the [AI Talent Working Group](https://ai.gov.my/media/news-details/14022025_PRESS_RELEASE_NAIO_ENGAGES_STAKEHOLDERS_TO_SHAPE_MALAYSIA%E2%80%99S_AI_LANDSCAPE.pdf) at the National Artificial Intelligence Office (NAIO), Ministry of Digital, Malaysia.
-- **February**
-  - Joined as a researcher in an AI implementation project at Hospital Kajang, Malaysia.
-
----
-*For colleagues and collaborators, here is a [link to shared temporary files and resources](https://drive.google.com/drive/folders/1ALmGkdsYn2whATtXFG42tRSyscCsicuV?usp=drive_link).*
+<div class="ah-page" markdown="0">
+<header class="ah-hero"><svg class="ah-art" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="ah-dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#92ddf8" opacity=".45"/></pattern></defs><rect width="400" height="240" fill="url(#ah-dots)"/><g fill="none" stroke="#92ddf8" stroke-width="1.2"><path d="M0 220 Q90 185 125 125 T235 110 T400 16"/><path d="M0 238 Q90 205 125 145 T235 130 T400 36" opacity=".5"/><path d="M35 240L115 140L180 175L250 65L315 100L400 10" opacity=".65"/></g><g fill="#c4f0ff"><circle cx="115" cy="140" r="4"/><circle cx="180" cy="175" r="4"/><circle cx="250" cy="65" r="4"/><circle cx="315" cy="100" r="4"/></g></svg><span class="ah-kicker">STATISTICS · DATA SCIENCE · ARTIFICIAL INTELLIGENCE</span><h2>Ahmad Hakiim Jamaluddin<span>, PhD</span></h2><p>Senior Lecturer in Statistics &amp; Data Science. Developing statistical methods for complex data and connecting research with real-world applications.</p><p class="ah-sub">Department of Mathematics and Statistics · Universiti Putra Malaysia</p><div class="ah-actions"><a class="ah-btn ah-primary" href="{{ base_path }}/group/">Explore my research group</a><a class="ah-btn ah-outline" href="{{ base_path }}/cv/">Curriculum vitae</a><a class="ah-btn ah-outline" href="mailto:ahmadhakiim@upm.edu.my">Get in touch</a></div></header>
+<div class="ah-facts"><div><strong>UPM</strong><small>Senior Lecturer, since 2025</small></div><div><strong>UNSW Sydney</strong><small>PhD in Mathematics & Statistics, 2025</small></div><div><strong>ISMy</strong><small>Council member, 2026</small></div></div><nav class="ah-nav" aria-label="On this page"><a href="#about-me">About me</a><a href="#research">Research</a><a href="#updates">Recent updates</a><a href="#beyond">Beyond academia</a></nav>
+<section class="ah-section" id="about-me"><span class="ah-kicker">ACADEMIC PROFILE</span><h2>About me</h2><p>I am a statistician and data scientist at Universiti Putra Malaysia (UPM). I completed my PhD in Mathematics &amp; Statistics at UNSW Sydney, Australia, in 2025. My doctoral training took place in the Statistical Computing Lab at the UNSW Data Science Hub (uDASH), under the supervision of Professor <a href="https://web.maths.unsw.edu.au/~scott/Welcome.html">Scott Sisson</a> and Dr. <a href="https://www.borisberanger.com">Boris Beranger</a>.</p></section>
+<section class="ah-section" id="research"><span class="ah-kicker">RESEARCH & EDUCATION</span><h2>Research with real-world purpose</h2><div class="ah-grid"><article class="ah-card"><h3>Statistical methodology</h3><p>Scalable statistical inference, symbolic data analysis and modelling for large, complex datasets.</p></article>
+<article class="ah-card"><h3>Statistical machine learning & AI</h3><p>Imbalanced classification, deep learning and uncertainty quantification for reliable data-driven decisions.</p></article>
+<article class="ah-card"><h3>Interdisciplinary applications</h3><p>Research across healthcare, climatology and astronomy, bringing statistical methodology into applied scientific problems.</p></article>
+<article class="ah-card"><h3>Teaching & mentorship</h3><p>Connecting statistical foundations with practical computing, data analysis and research-led learning.</p><a class="ah-link" href="{{ base_path }}/teaching/">Explore teaching →</a></article>
+</div><div class="ah-tags"><span class="ah-tag">Data Science</span><span class="ah-tag">Machine Learning</span><span class="ah-tag">Deep Learning</span><span class="ah-tag">Artificial Intelligence</span></div><div class="ah-actions"><a class="ah-btn ah-primary" href="{{ base_path }}/group/">Visit Statistical Data Science Group</a></div></section>
+<section class="ah-section" id="updates"><span class="ah-kicker">ACADEMIC JOURNEY</span><h2>Recent updates & milestones</h2><p class="ah-intro">A chronological record of research, teaching, collaborations and academic service.</p><details class="ah-year" open><summary>2026<small>15 updates</small></summary><div class="ah-timeline"><div class="ah-event"><div class="ah-month">September</div><ul><li>Appointed as a council member of the Institute of Statistics Malaysia (ISMy).</li><li>Received the Best Presenter Award at both the 19th National Statistics Seminar (ISMy) and the 33rd National Mathematics Symposium (PERSAMA).</li><li>Delivered an invited talk at the 2nd National Conference on Data-Driven Modelling and Machine Learning Algorithms (MSORSM).</li></ul></div><div class="ah-event"><div class="ah-month">August</div><ul><li>Awarded a UPM research grant (Geran Inisiatif Putra Muda) for <em>Adaptive Composite-Likelihood Symbolic Inference and Optimal Histogram Design for High-Dimensional Data</em>.</li><li>Facilitated a Statistics and Data Science activity for SERATAS high school students at the INSPEM UPM Math Camp.</li></ul></div><div class="ah-event"><div class="ah-month">July</div><ul><li>Invited as a plenary speaker and judge at INNOVATHON 2026: <a href="{{ base_path }}/innovathon_plenary2026/">AI Transformation of Reward Culture &amp; Quick-Win Projects</a>.</li><li>Shared insights at a Data Science Trio-Seminar at the Department of Mathematics and Statistics, Malaysia.</li></ul></div><div class="ah-event"><div class="ah-month">June</div><ul><li>Delivered a pre-innovathon workshop on AI innovation for healthcare professionals at Hospital Tengku Permaisuri Norashikin, Malaysia.</li><li>Guest lectured on <em>R for Data Science</em> at Universiti Teknologi MARA, Malaysia.</li></ul></div><div class="ah-event"><div class="ah-month">May</div><ul><li>Conducted a Data Analytics workshop at Kolej Dua Belas, UPM, and an AI Automation workshop at Hospital Dalat, Sarawak.</li></ul></div><div class="ah-event"><div class="ah-month">April</div><ul><li>Delivered guest lectures on symbolic data analysis and machine learning for healthcare analytics, featuring Malaysian and Singaporean projects, at Universitas Brawijaya, Indonesia.</li><li>Conducted a symbolic data analysis workshop using R at the International Summer Program, Faculty of Science and Technology, Universitas Airlangga, Indonesia.</li></ul></div><div class="ah-event"><div class="ah-month">March</div><ul><li>Co-authored <a href="https://www.amazon.com/Strategic-Analytics-University-Governance-Intelligence-ebook/dp/B0GV39LVG6"><em>Strategic Analytics in University Governance</em></a> with Shukor Sanim Mohd Fauzi and Ray Adderley JM Gining.</li><li>Appointed as a visiting lecturer at the Department of Mathematics, Universitas Brawijaya, Indonesia, and as an external expert reviewer for the BS Health Data Science Programme at Health Services Academy, Pakistan.</li></ul></div><div class="ah-event"><div class="ah-month">February</div><ul><li>Served as Organising Chair of the <a href="https://idsc2026.github.io/">International Data Science Challenge (IDSC) 2026</a>, a collaboration between UPM and Universitas Airlangga, Universitas Mulawarman and Universitas Brawijaya.</li></ul></div></div></details>
+<details class="ah-year"><summary>2025<small>12 updates</small></summary><div class="ah-timeline"><div class="ah-event"><div class="ah-month">December</div><ul><li>Guest lectured on Health Data Science at the Department of Mathematics, Universitas Mulawarman, Indonesia.</li></ul></div><div class="ah-event"><div class="ah-month">November</div><ul><li>Delivered a <a href="https://www.instagram.com/statistics_unair/p/DQ9ZIgcj2Qo/?hl=en">guest lecture on Machine Learning</a> at the Department of Mathematics, Universitas Airlangga, Indonesia.</li></ul></div><div class="ah-event"><div class="ah-month">October</div><ul><li>Received a Silver Medal Award at <a href="https://sites.google.com/unimap.edu.my/xcipta">X-CIPTA</a> for collaborative work with Hospital Dalat and UPM.</li><li>Began my appointment as <a href="https://science.upm.edu.my/jabatan/matematik_dan_statistik/staf_akademik-71360">Senior Lecturer in Statistics &amp; Data Science</a> at UPM.</li></ul></div><div class="ah-event"><div class="ah-month">August</div><ul><li>Received the Best Presenter Award at the <a href="https://www.ukm.my/ism/">7th ISM International Statistical Conference</a> in Malaysia.</li><li>Initiated a collaboration on IT system development for Hospital Dalat, Malaysia.</li></ul></div><div class="ah-event"><div class="ah-month">July</div><ul><li>Facilitated a workshop on ShinyR dashboards using LLMs at the <a href="https://mymahtas.moh.gov.my/index.php/nhta-conference-2025/preconference-tab-tab">National Health Technology Assessment (NHTA) 2025 pre-conference workshop</a>.</li><li>Served as a Research Officer at the School of Mathematics &amp; Statistics, UNSW Sydney, and graduated with my PhD, with the thesis nominated for the Outstanding Thesis Award.</li></ul></div><div class="ah-event"><div class="ah-month">May</div><ul><li>Delivered a <a href="https://www.instagram.com/p/DJ8rfMwPuiy/?utm_source=ig_web_copy_link">guest lecture on Data Science</a> at Universitas Airlangga, Indonesia, and initiated an inter-departmental collaboration with UPM.</li></ul></div><div class="ah-event"><div class="ah-month">April</div><ul><li>Represented NAIO AI Talent in discussions and validation of the Malaysian AI Literacy Framework and Guidelines organised by the Ministry of Education (MOE), Malaysia.</li></ul></div><div class="ah-event"><div class="ah-month">March</div><ul><li>Appointed Education Sector Leader of the <a href="https://ai.gov.my/media/news-details/14022025_PRESS_RELEASE_NAIO_ENGAGES_STAKEHOLDERS_TO_SHAPE_MALAYSIA%E2%80%99S_AI_LANDSCAPE.pdf">AI Talent Working Group</a> at the National Artificial Intelligence Office (NAIO), Ministry of Digital, Malaysia.</li></ul></div><div class="ah-event"><div class="ah-month">February</div><ul><li>Joined an AI implementation research project at Hospital Kajang, Malaysia.</li></ul></div></div></details>
+</section>
+<section class="ah-section" id="beyond"><h2>Beyond academia</h2><div class="ah-feature"><h3>Running, coffee &amp; table tennis</h3><p>Outside work, I enjoy evening runs, a good flat white and the occasional game of table tennis.</p><a class="ah-link" href="{{ base_path }}/gallery/">Explore my memories →</a></div><blockquote class="ah-quote">“When I was young, I admired clever people. Now that I am old, I admire kind people.”<cite>— Abraham Joshua Heschel</cite></blockquote></section>
+<section class="ah-section" id="contact"><h2>Let’s connect</h2><div class="ah-dark"><h3>Research, teaching and collaboration</h3><p>I welcome enquiries from prospective students, researchers and collaborators.</p><div class="ah-actions"><a class="ah-btn ah-primary" href="mailto:ahmadhakiim@upm.edu.my">Email me</a><a class="ah-btn ah-outline" href="{{ base_path }}/group/">Research opportunities</a></div></div><p class="ah-intro" style="margin-top:16px">For colleagues and collaborators: <a href="https://drive.google.com/drive/folders/1ALmGkdsYn2whATtXFG42tRSyscCsicuV?usp=drive_link">shared temporary files and resources</a>.</p></section>
+<footer class="ah-footer"><span>Ahmad Hakiim Jamaluddin · Universiti Putra Malaysia</span><a href="mailto:ahmadhakiim@upm.edu.my">ahmadhakiim@upm.edu.my</a></footer>
+</div>
