@@ -1,0 +1,161 @@
+---
+layout: archive
+title: "Statistical Data Science Group"
+permalink: /group/
+author_profile: false
+classes: wide
+---
+
+{% include base_path %}
+
+<style>
+/* Academic editorial design. Scoped to the five redesigned pages.
+   No external fonts, scripts or framework dependencies. */
+.ae-page {
+  --navy:#10243c; --blue:#245786; --ink:#263340; --muted:#536271;
+  --line:#dce2e8; --pale:#f4f6f8; --paper:#fff; --accent:#8b243d;
+  font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  font-size:16px; line-height:1.72; color:var(--ink); min-width:0;
+  max-width:1100px; margin:0 auto 3rem; container-type:inline-size;
+  overflow-wrap:break-word;
+}
+.ae-page *, .ae-page *::before,.ae-page *::after {box-sizing:border-box}
+.ae-page :is(h2,h3,h4,p,figure,ul,ol,blockquote) {margin:0; border:0; padding:0; color:inherit}
+.ae-page :is(h2,h3,h4) {line-height:1.28; letter-spacing:normal; font-weight:650; font-family:inherit; color:var(--navy)}
+.ae-page p+p {margin-top:.75em}
+.ae-page :is(ul,ol) {padding-left:1.35em; margin:.5em 0}
+.ae-page li {margin:.35em 0}
+.ae-page a {color:var(--blue); text-decoration:underline; text-underline-offset:.17em; overflow-wrap:anywhere}
+.ae-page a:hover {color:var(--accent)}
+.ae-page :is(a,summary):focus-visible {outline:3px solid #b58532; outline-offset:4px}
+.ae-page :is(.ah-hero,.sdsg-hero) {background:var(--paper); border-top:3px solid var(--navy); border-bottom:1px solid var(--line); padding:30px 0 26px; color:var(--ink);}
+.ae-page :is(.ah-hero,.sdsg-hero) h2 {font-family:Georgia,"Times New Roman",serif; font-size:clamp(2rem,4.1vw,3rem); font-weight:400; letter-spacing:-.035em; line-height:1.14; margin:6px 0 16px; max-width:27ch}
+.ae-page .ah-hero h2 span {color:var(--muted)}
+.ae-page :is(.ah-kicker,.sdsg-kicker) {display:block; font-size:.72rem; font-weight:650; letter-spacing:.09em; text-transform:uppercase; color:var(--blue); margin-bottom:8px}
+.ae-page .ae-lead {font-size:1.16rem; line-height:1.55; color:var(--navy); max-width:62ch; font-weight:500}
+.ae-page :is(.ah-hero,.sdsg-hero) p:not(.ae-lead):not(.ah-kicker):not(.sdsg-kicker) {font-size:.94rem; color:var(--muted); max-width:76ch; margin-top:.5em}
+.ae-page :is(.ah-actions,.sdsg-actions) {display:flex; flex-wrap:wrap; align-items:center; gap:12px 18px; margin-top:19px}
+.ae-page :is(.ah-btn,.sdsg-btn) {display:inline-flex; align-items:center; justify-content:center; min-height:44px; border:1px solid var(--navy); border-radius:3px; padding:9px 16px; font-weight:600; font-size:.88rem; line-height:1.4; text-decoration:none; max-width:100%; text-align:center}
+.ae-page :is(.ah-primary,.sdsg-btn-primary) {background:var(--navy); color:#fff}
+.ae-page :is(.ah-primary,.sdsg-btn-primary):hover {background:var(--blue);color:#fff}
+.ae-page :is(.ah-outline,.sdsg-btn-outline) {background:#fff;color:var(--navy)}
+.ae-page :is(.ah-outline,.sdsg-btn-outline):hover {background:var(--pale)}
+.ae-page :is(.ah-nav,.sdsg-nav) {display:flex;flex-wrap:wrap;gap:10px 22px;padding:14px 0;border-bottom:1px solid var(--line);font-size:.86rem;line-height:1.4}
+.ae-page :is(.ah-nav,.sdsg-nav) a {text-decoration:none; font-weight:600; color:var(--blue); padding:4px 0}
+.ae-page :is(.ah-nav,.sdsg-nav) a:hover {text-decoration:underline}
+.ae-page :is(.ah-section,.sdsg-section) {margin-top:38px;scroll-margin-top:100px;min-width:0}
+.ae-page :is(.ah-section,.sdsg-section)>h2 {font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.5rem,2.65vw,2rem);font-weight:400;letter-spacing:-.02em;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}
+.ae-page :is(.ah-intro,.sdsg-intro) {color:var(--muted);margin-bottom:18px!important}
+.ae-page :is(.ah-grid,.sdsg-grid,.sdsg-people,.sdsg-join-grid) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin:16px 0}
+.ae-page :is(.sdsg-three) {grid-template-columns:repeat(3,minmax(0,1fr))}
+.ae-page :is(.ah-card,.sdsg-card,.sdsg-person,.sdsg-join-card) {min-width:0;background:var(--paper);border:0;border-top:1px solid var(--line);border-radius:0;padding:16px 0 4px;box-shadow:none}
+.ae-page :is(.ah-card,.sdsg-card,.sdsg-person,.sdsg-join-card) :is(h3,h4) {font-size:1.08rem;margin-bottom:8px;font-weight:650}
+.ae-page :is(.ah-card,.sdsg-card,.sdsg-person,.sdsg-join-card) p {font-size:.93rem;color:var(--ink);line-height:1.65}
+.ae-page :is(.ah-card,.sdsg-card,.sdsg-person,.sdsg-join-card) li {font-size:.9rem}
+.ae-page :is(.ah-card,.sdsg-card,.sdsg-person,.sdsg-join-card) p+p {margin-top:10px}
+.ae-page :is(.ah-feature,.sdsg-feature,.ah-dark) {padding:20px 22px;background:var(--pale);border-left:3px solid var(--blue);margin:14px 0;color:var(--ink)}
+.ae-page :is(.ah-feature,.sdsg-feature,.ah-dark) h3 {font-size:1.12rem;margin-bottom:8px}
+.ae-page :is(.ah-tags,.sdsg-tags) {display:flex;flex-wrap:wrap;gap:6px 10px;margin:12px 0 0}
+.ae-page :is(.ah-tag,.sdsg-tag) {display:inline-block;color:var(--muted);font-size:.75rem;font-weight:550;line-height:1.4;border:1px solid var(--line);padding:4px 8px;border-radius:2px;background:#fff}
+.ae-page :is(.ah-meta,.ae-meta,.sdsg-role) {font-size:.81rem!important;color:var(--muted)!important;line-height:1.5;font-weight:500}
+.ae-page :is(.ah-role) {border-bottom:1px solid var(--line);padding:17px 0}
+.ae-page .ah-role h3 {font-size:1.08rem;margin:6px 0}
+.ae-page .ah-role p {font-size:.93rem}
+.ae-page .ae-course-list {margin-top:20px}
+.ae-page .ah-course {padding:19px 0;border-top:1px solid var(--line)}
+.ae-page .ah-course .ah-tag {color:var(--blue);font-weight:700;border:0;padding:0;margin-bottom:6px}
+.ae-page .ah-course h3 {font-size:1.22rem;margin-bottom:5px}
+.ae-page .ah-course .ah-link {display:inline-block;margin-top:9px}
+.ae-page .ah-year {border:1px solid var(--line);border-radius:2px;margin:10px 0;background:#fff;min-width:0}
+.ae-page .ah-year summary {font-weight:600;cursor:pointer;color:var(--navy);padding:12px 16px;list-style-position:inside;background:var(--pale);font-size:.95rem}
+.ae-page .ah-year summary small {font-weight:400;color:var(--muted);margin-left:10px;font-size:.78rem}
+.ae-page .ah-timeline {padding:10px 17px;min-width:0}
+.ae-page .ah-event {display:grid;grid-template-columns:105px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ae-page .ah-event:last-child {border:0}
+.ae-page .ah-month {font-size:.84rem;font-weight:650;color:var(--blue)}
+.ae-page .ah-event ul {margin:0;font-size:.9rem}
+.ae-page .ah-event li:first-child {margin-top:0}
+.ae-page .ah-facts {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:16px 0;border-block:1px solid var(--line)}
+.ae-page .ah-facts>div {min-width:0;padding:12px 15px;border-right:1px solid var(--line)}
+.ae-page .ah-facts>div:last-child {border:0}
+.ae-page .ah-facts strong {display:block;font-size:1.1rem;color:var(--navy);line-height:1.4}
+.ae-page .ah-facts small {display:block;font-size:.8rem;color:var(--muted);margin-top:4px;line-height:1.5}
+.ae-page .ae-bibliography {padding-left:1.4em;font-size:.94rem}
+.ae-page .ae-bibliography li {padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line)}
+.ae-page .ae-list {font-size:.94rem}
+.ae-page .ah-quote {border-left:2px solid var(--line);margin-top:18px;padding:5px 16px;font-family:Georgia,serif;font-style:italic;color:var(--muted)}
+.ae-page .ah-quote cite {display:block;font-family:inherit;font-size:.84rem;margin-top:6px}
+.ae-page .ah-gallery {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}
+.ae-page .ah-photo {min-width:0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;padding-bottom:12px}
+.ae-page .ah-photo>a {display:block;background:var(--pale);aspect-ratio:4/3;overflow:hidden}
+.ae-page .ah-photo img {display:block;width:100%;height:100%;object-fit:contain;background:var(--pale);margin:0;border:0;border-radius:0;box-shadow:none}
+.ae-page .ah-photo figcaption {padding:11px 0 0;font-size:.85rem;line-height:1.58;color:var(--muted)}
+.ae-page .ah-photo figcaption strong {display:block;font-size:1rem;color:var(--navy);margin:5px 0}
+.ae-page .ah-photo figcaption .ah-tag {border:0;padding:0;color:var(--blue);background:none}
+.ae-page .ah-pdf {display:block;width:100%;height:clamp(430px,82vh,950px);border:1px solid var(--line);background:var(--pale)}
+.ae-page .sdsg-brand {display:flex;align-items:center;justify-content:space-between;gap:24px;background:#fff;padding:14px 0 26px}
+.ae-page .sdsg-brand img {display:block;width:auto;height:auto;object-fit:contain;margin:0;border:0;border-radius:0;box-shadow:none}
+.ae-page .sdsg-upm {max-width:30%;max-height:86px}
+.ae-page .sdsg-logo {max-width:62%;max-height:100px}
+.ae-page .sdsg-hero h2 {max-width:32ch}
+.ae-page .sdsg-wide-card {grid-column:1/-1}
+.ae-page .sdsg-domain {padding:0;border:1px solid var(--line);background:#fff}
+.ae-page .sdsg-domain-art {height:130px;overflow:hidden;background:#e9eef3}
+.ae-page .sdsg-domain-art svg {display:block;width:100%;height:100%}
+.ae-page .sdsg-domain-body {padding:18px}
+.ae-page .sdsg-domain-body h3 {font-family:Georgia,serif;font-weight:400;font-size:1.42rem}
+.ae-page .sdsg-partners {border-top:1px solid var(--line);margin-top:16px;padding-top:12px;font-size:.85rem}
+.ae-page .sdsg-partners>strong {color:var(--navy)}
+.ae-page .sdsg-feature {display:grid;grid-template-columns:1.3fr 1fr;gap:20px}
+.ae-page .sdsg-subhead {font-size:1.13rem;margin-top:24px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.ae-page .sdsg-count {font-size:.78rem;font-weight:400;color:var(--muted);margin-left:8px}
+.ae-page .sdsg-people {margin:8px 0;gap:6px 24px}
+.ae-page .sdsg-person {border:0;border-bottom:1px solid var(--line);padding:12px 0}
+.ae-page .sdsg-person p {font-size:.9rem;margin-bottom:6px}
+.ae-page .sdsg-role {display:block}
+.ae-page .sdsg-join {background:var(--pale);padding:24px 26px;border-top:3px solid var(--navy)}
+.ae-page .sdsg-join-card {background:transparent}
+.ae-page .sdsg-contact {font-size:.88rem;margin-top:18px!important;color:var(--muted)}
+.ae-page :is(.ah-footer,.sdsg-footer) {display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;border-top:1px solid var(--line);padding:18px 0 0;margin-top:38px;font-size:.8rem;color:var(--muted)}
+/* Keep the theme's H1 and sidebar; use a restrained page-label above the content. */
+.archive:has(.ae-page) > .page__title {font-size:1rem;font-weight:600;letter-spacing:.02em;color:#536271;margin-bottom:16px}
+.archive:has(.ae-group) > .page__title {font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(1.5rem,3vw,2.2rem);color:#10243c}
+@container (max-width:780px) {.ae-page .sdsg-three {grid-template-columns:1fr}.ae-page .sdsg-domain {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.ae-page .sdsg-domain-art {height:100%;min-height:140px}.ae-page .sdsg-feature{grid-template-columns:1fr}}
+@container (max-width:490px) {.ae-page :is(.ah-grid,.sdsg-grid,.sdsg-people,.sdsg-join-grid,.ah-gallery,.ah-facts,.sdsg-domain,.sdsg-feature){grid-template-columns:1fr}.ae-page .sdsg-domain-art{height:130px;min-height:0}.ae-page .ah-facts>div{border-right:0;border-bottom:1px solid var(--line)}.ae-page .ah-facts>div:last-child{border:0}.ae-page .ah-event{grid-template-columns:1fr;gap:4px}.ae-page :is(.ah-section,.sdsg-section){margin-top:30px}.ae-page .sdsg-join{padding:18px}.ae-page .sdsg-brand{gap:12px;padding-bottom:18px}.ae-page :is(.ah-hero,.sdsg-hero){padding-top:22px}.ae-page :is(.ah-hero,.sdsg-hero) h2{font-size:2rem}.ae-page .ah-timeline{padding:10px 12px}.ae-page :is(.ah-nav,.sdsg-nav){gap:8px 14px}}
+@media print {.ae-page :is(.ah-nav,.sdsg-nav,.ah-actions,.sdsg-actions,.ah-pdf){display:none}.ae-page :is(.ah-section,.sdsg-section){break-inside:auto}.ae-page :is(.ah-card,.sdsg-card,.sdsg-person,.ah-photo){break-inside:avoid}.ae-page{max-width:none;color:#000}}
+
+/* Integrate with the actual AcademicPages archive, without affecting other pages. */
+#main > .archive:has(> .ae-group) {float:none; width:100%; max-width:1100px; margin:0 auto; padding-inline:0; clear:both;}
+.ae-group .sdsg-brand {min-width:0; flex-wrap:nowrap;}
+.ae-group .sdsg-brand img {flex:0 1 auto; min-width:0; height:auto; object-fit:contain;}
+.ae-group .sdsg-brand .sdsg-upm {width:30%; max-width:190px; max-height:none;}
+.ae-group .sdsg-brand .sdsg-logo {width:62%; max-width:430px; max-height:none;}
+.ae-group .sdsg-domain-art svg {max-width:100%; margin:0;}
+.ae-group .sdsg-nav {position:static; width:auto;}
+
+</style>
+
+<div class="sdsg-page ae-page ae-group">
+<header aria-label="Institutional identity" class="sdsg-brand"><img alt="Universiti Putra Malaysia logo" class="sdsg-upm" src="{{ '/images/sdsg/upm-logo.webp' | relative_url }}"/><img alt="Statistical Data Science Group logo" class="sdsg-logo" src="{{ '/images/sdsg/group-logo.webp' | relative_url }}"/></header>
+<section aria-labelledby="sdsg-hero-heading" class="sdsg-hero"><p class="sdsg-kicker">Department of Mathematics and Statistics · Faculty of Science</p><h2 id="sdsg-hero-heading">Statistical methods for complex data</h2><p class="ae-lead">Research in statistical methodology, data science and artificial intelligence at Universiti Putra Malaysia.</p><p>We develop statistically principled and computationally efficient methods for large and complex datasets, with applications in healthcare, climatology and astronomy.</p><div class="sdsg-actions"><a class="sdsg-btn sdsg-btn-primary" href="#sdsg-join">Research opportunities</a><a class="sdsg-btn sdsg-btn-outline" href="#sdsg-research">Research themes</a></div></section>
+<nav aria-label="Research group sections" class="sdsg-nav"><a href="#sdsg-about">About</a><a href="#sdsg-research">Methods</a><a href="#sdsg-domains">Applications</a><a href="#sdsg-projects">Projects</a><a href="#sdsg-outputs">Publications</a><a href="#sdsg-news">News</a><a href="#sdsg-impact">Engagement</a><a href="#sdsg-team">People</a><a href="#sdsg-join">Join us</a></nav>
+<section class="sdsg-section" id="sdsg-about"><h2>About the group</h2><p class="sdsg-intro">The Statistical Data Science Group brings together statistical modelling, mathematical reasoning, computational methods and machine learning to tackle problems that demand more than conventional data analysis. We aim to develop methods that are statistically principled, computationally efficient and useful in practice, while training the next generation of interdisciplinary researchers.</p><div class="sdsg-tags"><span class="sdsg-tag">Data Science</span><span class="sdsg-tag">Machine Learning</span><span class="sdsg-tag">Deep Learning</span><span class="sdsg-tag">Artificial Intelligence</span></div></section>
+<section class="sdsg-section" id="sdsg-research"><h2>Methodological research</h2><p class="sdsg-intro">Our research spans five interconnected themes, from statistical methodology development to the design and evaluation of intelligent systems.</p><div class="sdsg-grid"><article class="sdsg-card"><h3>Statistical Methodology for Big Data</h3><p>Develop scalable statistical inference for massive, complex and high-dimensional datasets. Our interests include likelihood-based modelling, computational statistics, efficient estimation and principled model evaluation.</p><div class="sdsg-tags"><span class="sdsg-tag">Likelihood-based inference</span><span class="sdsg-tag">Scalable computation</span><span class="sdsg-tag">High-dimensional data</span></div></article><article class="sdsg-card"><h3>Symbolic Data Analysis</h3><p>Represent large datasets through informative summaries, including histograms and distribution-valued data. We investigate optimal symbolic designs and likelihood-based methods that balance statistical accuracy with computational efficiency.</p><div class="sdsg-tags"><span class="sdsg-tag">Histogram-valued data</span><span class="sdsg-tag">Optimal designs</span><span class="sdsg-tag">Symbolic likelihoods</span></div></article><article class="sdsg-card"><h3>Imbalanced Classification</h3><p>Develop learning strategies for rare but consequential events. Our research includes adaptive resampling, cost-sensitive learning, meta-learning and recommendation systems for structurally complex datasets.</p><div class="sdsg-tags"><span class="sdsg-tag">Rare-event learning</span><span class="sdsg-tag">Resampling</span><span class="sdsg-tag">Cost-sensitive learning</span></div></article><article class="sdsg-card"><h3>Deep Learning</h3><p>Develop and evaluate deep learning methods for complex data, with emphasis on statistical foundations, efficient representations and practical applications. We explore symbolic deep learning and models for high-dimensional and image data.</p><div class="sdsg-tags"><span class="sdsg-tag">Neural networks</span><span class="sdsg-tag">Symbolic deep learning</span><span class="sdsg-tag">Representation learning</span></div></article><article class="sdsg-card sdsg-wide-card"><h3>Uncertainty Quantification</h3><p>Develop methods to measure, assess and communicate predictive uncertainty, particularly for deep learning models in high-stakes applications. Our aim is to support more reliable, interpretable and transparent AI-assisted decisions.</p><div class="sdsg-tags"><span class="sdsg-tag">Predictive uncertainty</span><span class="sdsg-tag">Model reliability</span><span class="sdsg-tag">Trustworthy AI</span></div></article></div></section>
+<section class="sdsg-section" id="sdsg-domains"><h2>Scientific applications and collaborators</h2><p class="sdsg-intro">We work across disciplinary boundaries, bringing statistical and computational expertise to real scientific challenges through collaboration with domain specialists.</p><div class="sdsg-grid sdsg-three"><article class="sdsg-card sdsg-domain"><div class="sdsg-domain-art"><svg aria-hidden="true" preserveAspectRatio="xMidYMid slice" viewBox="0 0 300 140"><rect fill="#123d62" height="140" width="300"></rect><g opacity=".23" stroke="#78cce4"><path d="M0 35H300M0 70H300M0 105H300M50 0V140M100 0V140M150 0V140M200 0V140M250 0V140"></path></g><circle cx="150" cy="70" fill="#1a597e" r="45" stroke="#75cde3" stroke-width="1.4"></circle><path d="M150 44V96M124 70H176" stroke="#fff" stroke-linecap="round" stroke-width="9"></path><path d="M0 108H40L50 93 62 119 77 68 91 108H112M188 108H218L229 90 242 113 255 99 270 108H300" fill="none" stroke="#83e8f5" stroke-width="2"></path></svg></div><div class="sdsg-domain-body"><h3>Healthcare</h3><p>Statistical and AI methods for clinical data, medical imaging, patient monitoring and healthcare systems.</p><p><strong>Clinical analytics · Medical AI · Health data science</strong></p><div class="sdsg-partners"><strong>Research collaboration</strong><ul><li>Hospital Tengku Permaisuri Norashikin, Malaysia</li><li>Hospital Dalat, Malaysia</li><li>Sengkang General Hospital, Singapore</li></ul></div></div></article><article class="sdsg-card sdsg-domain"><div class="sdsg-domain-art"><svg aria-hidden="true" preserveAspectRatio="xMidYMid slice" viewBox="0 0 300 140"><rect fill="#11637b" height="140" width="300"></rect><g fill="none" opacity=".44" stroke="#a3e6e9"><ellipse cx="150" cy="78" rx="97" ry="47"></ellipse><ellipse cx="150" cy="78" rx="97" ry="30"></ellipse><ellipse cx="150" cy="78" rx="51" ry="47"></ellipse><ellipse cx="150" cy="78" rx="20" ry="47"></ellipse><path d="M53 78H247M150 31V125"></path></g><g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="2.5"><path d="M31 49C63 26 94 41 110 33S148 11 167 27 207 39 230 23 260 17 280 34"></path><path d="M26 61C65 38 85 59 111 45S155 26 172 40 209 50 232 39 264 29 282 46" opacity=".5"></path></g><circle cx="230" cy="23" fill="#fff" r="4"></circle></svg></div><div class="sdsg-domain-body"><h3>Climatology</h3><p>Statistical modelling and machine learning for weather and climate data, environmental variability and extreme events.</p><p><strong>Climate modelling · Spatiotemporal data · Environmental risk</strong></p><div class="sdsg-partners"><strong>Research collaboration</strong><ul><li><a href="https://www.met.gov.my/en/">Malaysian Meteorological Department (MET Malaysia)</a></li></ul></div></div></article><article class="sdsg-card sdsg-domain"><div class="sdsg-domain-art"><svg aria-hidden="true" preserveAspectRatio="xMidYMid slice" viewBox="0 0 300 140"><rect fill="#19264f" height="140" width="300"></rect><g fill="#d9e7ff"><circle cx="31" cy="25" r="1.3"></circle><circle cx="75" cy="49" r="2"></circle><circle cx="113" cy="12" r="1.2"></circle><circle cx="215" cy="27" r="1.5"></circle><circle cx="273" cy="58" r="2"></circle><circle cx="247" cy="116" r="1.5"></circle><circle cx="42" cy="108" r="1.5"></circle><circle cx="182" cy="125" r="1.2"></circle><circle cx="285" cy="17" r="1.4"></circle></g><g fill="none" stroke="#a8bfff" transform="rotate(-25 150 70)"><ellipse cx="150" cy="70" opacity=".5" rx="106" ry="27"></ellipse><ellipse cx="150" cy="70" opacity=".75" rx="76" ry="20"></ellipse><ellipse cx="150" cy="70" rx="53" ry="14"></ellipse></g><circle cx="150" cy="70" fill="#465cb0" r="32"></circle><path d="M123 62Q150 51 178 66M123 77Q150 65 178 78" fill="none" opacity=".8" stroke="#b5c6fa" stroke-width="2"></path><circle cx="237" cy="28" fill="#d5e8ff" r="5"></circle></svg></div><div class="sdsg-domain-body"><h3>Astronomy</h3><p>Explore scalable statistical and machine learning methods for large astronomical datasets, source classification and time-dependent observations.</p><p><strong>Astronomical data science · Time series · Large-scale inference</strong></p><div class="sdsg-partners"><strong>Research collaboration</strong><ul><li><a href="https://www.unisza.edu.my/faculties/east-coast-environmental-research-intitute-eseri/">East Coast Environmental Research Institute (ESERI), UniSZA</a></li></ul></div></div></article></div></section><section class="sdsg-section" id="sdsg-projects"><h2>Funded research projects</h2><p class="sdsg-intro">Principal-investigator projects led by the group leader, as listed in his curriculum vitae.</p><div class="sdsg-grid"><article class="sdsg-card"><p class="ae-meta">Geran Putra Khas · 2026–2028</p><h3>Federated Symbolic Statistical Learning for Privacy-preserving Electronic Health Records and Patient Monitoring</h3><p>RM101,028 · Principal investigator</p><p>Collaborators: UiTM, Hospital Dalat and Hospital Tengku Permaisuri Norashikin.</p></article><article class="sdsg-card"><p class="ae-meta">Geran Putra Inisiatif Putra Muda · 2026–2028</p><h3>Adaptive Composite-Likelihood Symbolic Inference and Optimal Histogram Design for High-Dimensional Data</h3><p>RM20,000 · Principal investigator</p><p>Collaborator: Malaysian Meteorological Department.</p></article></div><p><a href="{{ base_path }}/cv/#funding">Additional research and consultancy projects</a></p></section><section class="sdsg-section" id="sdsg-outputs"><h2>Selected scholarly outputs</h2><p class="sdsg-intro">Selected publications by the group leader related to our methodological and applied research.</p><ol class="ae-bibliography"><li><strong>Jamaluddin, A. H.</strong>, et al. (2026). Accelerating parametric inference in healthcare data streams using symbolic histogram likelihoods. <em>Statistics, Optimization &amp; Information Computing</em>. Online First. <a href="https://iapress.org/index.php/soic/article/view/4242">https://doi.org/10.19139/soic-2310-5070-4242</a>.</li><li><strong>Jamaluddin, A. H.</strong>, &amp; Mahat, N. I. (2020). Validation assessments on resampling method in imbalanced binary classification for linear discriminant analysis. <em>Journal of Information and Communication Technology, 20</em>(1), 83–102.</li><li>Dani, A. T. R., et al. (including <strong>Jamaluddin, A. H.</strong>) (2026). Modeling Earth skin temperature and cloud amount: A hybrid Fourier series–neural network for Kalimantan environmental patterns. <em>International Journal of Advances in Data and Information Systems, 7</em>(2).</li><li>Dani, A. T. R., et al. (including <strong>Jamaluddin, A. H.</strong>) (2026). A new nonparametric regression approach using a three-mixed estimator (T-MENR) with application in public health data: A case study of prevalence of hypertension. <em>Statistics, Optimization &amp; Information Computing</em>. Online First. <a href="https://doi.org/10.19139/soic-2310-5070-3951">https://doi.org/10.19139/soic-2310-5070-3951</a>.</li></ol><p><a href="{{ base_path }}/cv/#publications">Full publication list</a></p></section><section class="sdsg-section" id="sdsg-news"><h2>Group news</h2><ul class="ae-list"><li><strong>2026:</strong> Research grants supporting federated symbolic statistical learning and adaptive symbolic inference (2026–2028).</li><li><strong>February–April 2026:</strong> International Data Science Challenge, organised in collaboration with UPM and Indonesian universities. <a href="https://idsc2026.github.io/">Event website</a>.</li><li><strong>2025:</strong> X-CIPTA Silver Medal for collaborative healthcare innovation involving UNSW Sydney, Hospital Dalat and UPM.</li></ul><p><a href="{{ base_path }}/#updates">More academic news</a></p></section>
+<section class="sdsg-section" id="sdsg-impact"><h2>Knowledge exchange and professional engagement</h2><p class="sdsg-intro">We aim to translate methodological research into useful analytical tools, responsible AI and evidence-informed decisions for healthcare, government and industry. Selected engagements by the group leader include:</p><div class="sdsg-grid">
+<article class="sdsg-card"><h3>National AI policy &amp; strategy</h3><p>Education Sector Lead, AI Talent Working Group, National Artificial Intelligence Office (NAIO), Ministry of Digital Malaysia (2025). Contributions focused on AI talent development and AI literacy in education.</p></article>
+<article class="sdsg-card"><h3>Clinical analytics &amp; AI translation</h3><p>AI Research Fellow engagements at Sengkang General Hospital, Hospital Kajang and Hospital Dalat (2025), and AI MedTech training with SalamPro (2025).</p></article>
+<article class="sdsg-card"><h3>Collaborative healthcare innovation</h3><p>Silver Medal, X-CIPTA (2025), for collaborative healthcare innovation involving UNSW Sydney, Hospital Dalat and Universiti Putra Malaysia.</p></article>
+<article class="sdsg-card"><h3>Corporate analytics &amp; mentorship</h3><p>Work Integrated Learning project advising at UNSW Sydney in collaboration with SAS Institute Australia (2024), complemented by prior analytics experience at RHB Banking Group.</p></article></div></section>
+<section class="sdsg-section" id="sdsg-team"><h2>Research group members</h2><p class="sdsg-intro">Our research environment welcomes students from different disciplines and institutions. We value rigorous thinking, open collaboration and curiosity.</p>
+<div class="sdsg-feature"><div><span class="sdsg-kicker">Group leader</span><h3>Dr. Ahmad Hakiim Jamaluddin</h3><p>Senior Lecturer in Statistics and Data Science<br/>Department of Mathematics and Statistics<br/>Faculty of Science, Universiti Putra Malaysia</p><div class="sdsg-tags"><span class="sdsg-tag">PhD · UNSW Sydney, Australia</span></div></div><div class="sdsg-lead-details"><p><strong>Research expertise</strong><br/>Statistical methodology, symbolic data analysis, machine learning and healthcare data science.</p><p><a href="https://hakiimj.github.io/">Academic profile ↗</a><br/><a href="mailto:ahmadhakiim@upm.edu.my">ahmadhakiim@upm.edu.my</a></p></div></div>
+<h3 class="sdsg-subhead">PhD candidates </h3><div class="sdsg-people"><article class="sdsg-person"><h4>Dr. Ferwahn Fairis Ab Karim</h4><p>Medicine &amp; Health Sciences, UPM</p><span class="sdsg-role">Co-supervisor with Assoc. Prof. Dr. Mohd Rafee Baharudin</span></article></div><h3 class="sdsg-subhead">Master’s by Research candidates </h3><div class="sdsg-people"><article class="sdsg-person"><h4>Muhammad Abbas</h4><p>Statistics, UPM</p><span class="sdsg-role">Co-supervisor with Dr. Mohd Shafie Mustafa &amp; Dr. Farid Zamani Che Rose</span></article><article class="sdsg-person"><h4>Md Shakib</h4><p>Statistics, UPM</p><span class="sdsg-role">Co-supervisor with Dr. Farid Zamani Che Rose</span></article><article class="sdsg-person"><h4>Sheriff A. Bah</h4><p>Computational Mathematics, Universitas Brawijaya, Indonesia</p><span class="sdsg-role">Co-supervisor with Assoc. Prof. Dr. Syaiful Anam</span></article></div><h3 class="sdsg-subhead">Honours students · Ongoing </h3><div class="sdsg-people"><article class="sdsg-person"><h4>Giridarkanna A/L Vijay Khanna</h4><p>BSc Statistics, UPM, Malaysia</p><span class="sdsg-role">Started 2026</span></article><article class="sdsg-person"><h4>Kevin Clement</h4><p>BSc Statistics, UPM, Malaysia</p><span class="sdsg-role">Started 2026</span></article><article class="sdsg-person"><h4>Lochanna Sengottaiyan</h4><p>BSc Statistics, UPM, Malaysia</p><span class="sdsg-role">Started 2026</span></article><article class="sdsg-person"><h4>Sametha Sivalingam</h4><p>BSc Statistics, UPM, Malaysia</p><span class="sdsg-role">Started 2026</span></article><article class="sdsg-person"><h4>Arman Azad Shahrezad</h4><p>BSc Statistics, UPM, Malaysia</p><span class="sdsg-role">Started 2026</span></article><article class="sdsg-person"><h4>Bashiri Surya</h4><p>BSc Statistics, Universitas Airlangga, Indonesia</p><span class="sdsg-role">Started 2026</span></article></div><h3 class="sdsg-subhead">Alumni &amp; completed research internships </h3><div class="sdsg-people"><article class="sdsg-person"><h4>Nur Zafnazuhani Jailani</h4><p>BSc Statistics, UPM, Malaysia</p><span class="sdsg-role">Honours student · Completed 2026</span></article><article class="sdsg-person"><h4>Nur Hanisah</h4><p>BSc Data Science, University of Sheffield, United Kingdom</p><span class="sdsg-role">Research intern · Completed 2026</span></article></div></section>
+<section class="sdsg-section sdsg-join" id="sdsg-join"><h2>Join the research group</h2><p>Interested in developing new statistical methodologies, working with real scientific data or translating AI research into practical systems? We welcome enquiries from motivated students, prospective researchers and academic or industry collaborators.</p><div class="sdsg-join-grid">
+<div class="sdsg-join-card"><h3>Research internships</h3><p>Work on statistical methodology and applied AI projects, with the aim of contributing to academic publications and gaining hands-on system development experience.</p><ul><li>Research supervision in mathematics and statistics</li><li>Software engineering guidance</li><li>Domain expertise in healthcare and astronomy</li></ul></div>
+<div class="sdsg-join-card"><h3>Who should apply?</h3><p>Students and graduates in Statistics, Mathematics, Data Science, Computer Science, Engineering or related disciplines.</p><p>We particularly encourage applicants who wish to transition from another scientific or technical discipline into data science and AI.</p></div>
+<div class="sdsg-join-card"><h3>Postgraduate research</h3><p>Enquire about Master's by Research and PhD supervision in statistical methodology, data science and interdisciplinary applications.</p></div>
+<div class="sdsg-join-card"><h3>Research &amp; industry collaboration</h3><p>We welcome discussion with researchers, healthcare professionals, software engineers, government agencies and industry teams interested in joint research or analytical system development.</p></div></div>
+<div class="sdsg-actions"><a class="sdsg-btn sdsg-btn-primary" href="mailto:ahmadhakiim@upm.edu.my?subject=Research%20Internship%20Enquiry">Enquire about internships ↗</a><a class="sdsg-btn sdsg-btn-outline" href="mailto:ahmadhakiim@upm.edu.my?subject=Research%20Collaboration%20Enquiry">Discuss collaboration</a></div>
+<p class="sdsg-contact">Contact: <a href="mailto:ahmadhakiim@upm.edu.my">ahmadhakiim@upm.edu.my</a><br/>For student enquiries, please include a brief introduction, your CV, research interests and proposed availability.</p></section>
+<footer class="sdsg-footer"><span>Statistical Data Science Group · Universiti Putra Malaysia</span><a href="#sdsg-hero-heading">Back to top ↑</a></footer>
+</div>
