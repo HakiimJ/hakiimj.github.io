@@ -2,113 +2,130 @@
 layout: archive
 title: "Statistical Data Science Group"
 permalink: /group/
-author_profile: true
+author_profile: false
+classes: wide
 ---
 
 {% include base_path %}
 
-<div class="teaching-content" markdown="1">
+<style>
 
-  <!-- ========================================== -->
-  <!-- SECTION 1: RESEARCH FOCUS AND AREAS        -->
-  <!-- ========================================== -->
-  <h2>Research Focus and Areas</h2>
-  
-  <p>The <strong>Statistical Data Science Group</strong> is dedicated to addressing complex data challenges through <strong>symbolic data analysis</strong>, <strong>imbalanced classification</strong> and <strong>uncertainty quantification</strong>. We strive to bridge foundational statistical methodologies with applied data science, with a particular emphasis on improving healthcare and public policy. We are always eager to welcome driven students and industry partners to collaborate with us. Inquiries are warmly welcomed at ahmadhakiim[at]upm[dot]edu[dot]my.</p>
-  
-  <h3>Symbolic Data Analysis (SDA)</h3>
-  <ul>
-    <li><strong>Overview:</strong> As datasets grow beyond the limits of traditional processing, novel modelling paradigms become essential. We extend Symbolic Data Analysis (SDA) approaches to model classical data through aggregate summaries. By focusing on optimal designs and likelihood-based frameworks, we enable sophisticated statistical methodologies—such as mixture models—to be applied to massive, complex datasets without critical information loss.</li>
-  </ul>
+.sdsg-page { --navy:#0a2145; --blue:#1759a4; --ink:#142a44; --muted:#52657c; --line:#dce5ef; --pale:#f1f6fb; --red:#a90835; --white:#fff; font-family: Inter, -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; font-size:16px; line-height:1.65; color:var(--ink); max-width:1200px; margin:0 auto 3rem; container-type:inline-size; }
+.sdsg-page *, .sdsg-page *::before, .sdsg-page *::after { box-sizing:border-box; }
+.sdsg-page h2,.sdsg-page h3,.sdsg-page h4,.sdsg-page p { margin:0; border:0; padding:0; color:inherit; font-family:inherit; }
+.sdsg-page h2,.sdsg-page h3,.sdsg-page h4 { line-height:1.2; letter-spacing:-.025em; font-weight:750; }
+.sdsg-page a { color:var(--blue); text-decoration:none; overflow-wrap:anywhere; }
+.sdsg-page a:hover { text-decoration:underline; }
+.sdsg-page a:focus-visible { outline:3px solid #e4a632; outline-offset:4px; }
+.sdsg-page ul { margin:0; padding-left:1.2em; }
+.sdsg-page li { margin:.25em 0; }
+.sdsg-brand { display:flex; align-items:center; justify-content:space-between; gap:24px; background:white; border:1px solid var(--line); border-radius:16px 16px 0 0; padding:20px 28px; }
+.sdsg-brand img { display:block; width:auto; height:auto; max-height:84px; object-fit:contain; margin:0; border:0; border-radius:0; box-shadow:none; }
+.sdsg-brand .sdsg-upm { max-width:30%; }
+.sdsg-brand .sdsg-logo { max-width:62%; }
+.sdsg-hero { position:relative; isolation:isolate; overflow:hidden; background:linear-gradient(115deg,#081b39 8%,#103666 72%,#185b82); color:#fff; padding:clamp(28px,5vw,62px); border-radius:0 0 18px 18px; }
+.sdsg-hero-art { position:absolute; z-index:-1; right:-2%; top:0; width:52%; height:100%; opacity:.55; pointer-events:none; }
+.sdsg-kicker { font-size:.72rem; font-weight:800; text-transform:uppercase; letter-spacing:.15em; color:var(--blue); display:block; margin-bottom:10px; }
+.sdsg-hero .sdsg-kicker,.sdsg-join .sdsg-kicker { color:#a6dbff; }
+.sdsg-hero h2 { font-size:clamp(2.1rem,5.1vw,4rem); max-width:770px; letter-spacing:-.055em; margin-bottom:19px; }
+.sdsg-hero h2 span { color:#92ddf8; }
+.sdsg-hero p { max-width:710px; color:#e2edf8; font-size:1.04rem; }
+.sdsg-hero .sdsg-affiliation { font-size:.83rem; margin-top:22px; color:#c0d4eb; }
+.sdsg-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:25px; }
+.sdsg-page .sdsg-btn { display:inline-flex; justify-content:center; align-items:center; gap:8px; min-height:45px; padding:11px 19px; border-radius:7px; font-size:.9rem; font-weight:750; line-height:1.4; text-decoration:none; border:1px solid transparent; }
+.sdsg-page .sdsg-btn-primary { background:#fff; color:#0b284f; }
+.sdsg-page .sdsg-btn-primary:hover { background:#dff2ff; }
+.sdsg-page .sdsg-btn-outline { border-color:#a8c7e4; color:#fff; }
+.sdsg-page .sdsg-btn-outline:hover { background:#ffffff19; }
+.sdsg-facts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); margin:18px 0 0; border:1px solid var(--line); border-radius:12px; background:white; }
+.sdsg-facts div { padding:20px; border-right:1px solid var(--line); }
+.sdsg-facts div:last-child { border:0; }
+.sdsg-facts strong { display:block; color:var(--navy); font-size:1.15rem; line-height:1.3; }
+.sdsg-facts span { display:block; font-size:.82rem; color:var(--muted); margin-top:5px; }
+.sdsg-nav { display:flex; flex-wrap:wrap; gap:9px 20px; padding:19px 0; margin-top:8px; border-bottom:1px solid var(--line); font-size:.84rem; font-weight:700; }
+.sdsg-nav a { color:var(--muted); }
+.sdsg-section { margin-top:52px; scroll-margin-top:85px; }
+.sdsg-section > h2 { font-size:clamp(1.65rem,3.4vw,2.3rem); color:var(--navy); margin-bottom:10px; }
+.sdsg-intro { max-width:850px; color:var(--muted)!important; margin-bottom:22px!important; }
+.sdsg-grid { display:grid; gap:16px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+.sdsg-three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.sdsg-card { border:1px solid var(--line); background:#fff; border-radius:13px; padding:23px; min-width:0; box-shadow:0 4px 16px #0a214505; }
+.sdsg-card h3 { font-size:1.17rem; color:var(--navy); margin:13px 0 8px; }
+.sdsg-card p,.sdsg-card li { font-size:.9rem; color:var(--muted); }
+.sdsg-card ul { margin-top:10px; }
+.sdsg-num { display:inline-flex; font-size:.78rem; font-weight:800; color:var(--blue); background:#e8f2fc; padding:5px 10px; border-radius:5px; letter-spacing:.06em; }
+.sdsg-wide-card { grid-column:1/-1; }
+.sdsg-tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:17px; }
+.sdsg-tag { display:inline-block; background:#eaf2fb; color:#164777; border:1px solid #d5e5f5; padding:5px 10px; border-radius:5px; font-weight:650; font-size:.75rem; line-height:1.5; }
+.sdsg-domain { padding:0; overflow:hidden; display:flex; flex-direction:column; }
+.sdsg-domain-art { height:140px; position:relative; overflow:hidden; color:white; background:#12365d; }
+.sdsg-domain-art svg { width:100%; height:100%; display:block; }
+.sdsg-domain-body { padding:21px; display:flex; flex-direction:column; flex:1; }
+.sdsg-domain-body h3 { margin:0 0 9px; font-size:1.35rem; }
+.sdsg-domain-body p { margin-bottom:12px; }
+.sdsg-partners { margin-top:auto; padding-top:15px; border-top:1px solid var(--line); }
+.sdsg-partners strong { display:block; color:var(--navy); font-size:.72rem; text-transform:uppercase; letter-spacing:.1em; margin-bottom:6px; }
+.sdsg-partners ul { list-style:none; padding:0; margin:0; }
+.sdsg-partners li { color:var(--ink); font-size:.83rem; line-height:1.45; padding:5px 0; }
+.sdsg-partners li + li { border-top:1px solid #edf2f7; }
+.sdsg-feature { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:24px; padding:26px; border:1px solid var(--line); background:var(--pale); border-radius:14px; }
+.sdsg-feature h3 { font-size:1.5rem; margin:0 0 8px; color:var(--navy); }
+.sdsg-feature p { color:var(--muted); font-size:.9rem; }
+.sdsg-feature .sdsg-kicker { margin-bottom:5px; }
+.sdsg-lead-details { background:white; border-radius:9px; padding:18px; border:1px solid var(--line); font-size:.86rem; }
+.sdsg-lead-details strong { color:var(--navy); }
+.sdsg-lead-details p+p { margin-top:10px; }
+.sdsg-people { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:12px; }
+.sdsg-person { padding:16px 18px; background:white; border:1px solid var(--line); border-radius:9px; }
+.sdsg-person h4 { font-size:1rem; color:var(--navy); margin:0 0 5px; overflow-wrap:anywhere; }
+.sdsg-person p { font-size:.83rem; color:var(--muted); }
+.sdsg-person .sdsg-role { display:block; font-size:.76rem; color:var(--blue); margin-top:6px; }
+.sdsg-subhead { display:flex; align-items:center; gap:10px; margin:26px 0 0!important; color:var(--navy)!important; font-size:1.1rem; }
+.sdsg-count { font-size:.72rem; color:var(--muted); font-weight:600; background:var(--pale); border-radius:5px; padding:4px 8px; letter-spacing:0; }
+.sdsg-join { background:linear-gradient(125deg,#0a2145,#154e79); color:#fff; padding:clamp(24px,4.5vw,43px); border-radius:17px; }
+.sdsg-join > h2 { color:white; }
+.sdsg-join > p { color:#dceafa; max-width:780px; }
+.sdsg-join-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin-top:21px; }
+.sdsg-join-card { background:#ffffff0d; border:1px solid #ffffff35; border-radius:10px; padding:20px; }
+.sdsg-join-card h3 { font-size:1.12rem; color:white; margin-bottom:8px; }
+.sdsg-join-card p,.sdsg-join-card li { color:#dfedf9; font-size:.87rem; }
+.sdsg-join .sdsg-contact { font-size:.88rem; margin-top:20px; overflow-wrap:anywhere; }
+.sdsg-join .sdsg-contact a { color:white; text-decoration:underline; }
+.sdsg-footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; margin-top:24px; padding-top:19px; border-top:1px solid var(--line); color:var(--muted); font-size:.8rem; }
+@container (max-width:780px) { .sdsg-three {grid-template-columns:1fr;} .sdsg-domain {display:grid;grid-template-columns:minmax(110px,32%) 1fr;} .sdsg-domain-art {height:100%;min-height:160px;} .sdsg-feature {grid-template-columns:1fr;} }
+@container (max-width:520px) { .sdsg-grid,.sdsg-people,.sdsg-join-grid,.sdsg-facts {grid-template-columns:1fr;} .sdsg-facts div {border-right:0;border-bottom:1px solid var(--line);padding:13px 17px;} .sdsg-brand {padding:14px;gap:12px;} .sdsg-hero {padding:28px 20px;} .sdsg-hero h2 {font-size:2.15rem;} .sdsg-hero-art {width:95%;opacity:.2;} .sdsg-domain {display:flex;} .sdsg-domain-art {height:122px;min-height:0;} .sdsg-card {padding:18px;} .sdsg-domain {padding:0;} .sdsg-section {margin-top:38px;} .sdsg-nav {gap:8px 14px;} }
+@media (max-width:600px) { .sdsg-hero-art {opacity:.2;} }
 
-  <h3>Imbalanced Classification</h3>
-  <ul>
-    <li><strong>Overview:</strong> In high-stakes domains such as medical diagnosis and fraud detection, the event of interest is often rare, which can challenge standard machine learning algorithms. Our group is dedicated to developing meta-learning frameworks to systematically address imbalanced classification, ensuring robust and fair predictive accuracy for minority classes.</li>
-    <li><strong>Data-Level Approaches:</strong> We mitigate class imbalance at the foundational level by developing and applying advanced <strong>resampling methodologies</strong> (including oversampling, undersampling, and hybrid techniques) tailored to the specific topological characteristics of a dataset.</li>
-    <li><strong>Algorithmic-Level Approaches:</strong> Beyond resampling, our research explores algorithmic interventions, particularly <strong>cost-sensitive learning</strong>, to mathematically penalise misclassifications and optimise models directly for minority class recognition.</li>
-    <li><strong>Recommendation Systems:</strong> We are pioneering novel recommendation architectures specifically designed to navigate class imbalance, particularly when compounded by other structural data irregularities.</li>
-  </ul>
+</style>
 
-  <h3>Uncertainty Quantification (UQ)</h3>
-  <ul>
-    <li><strong>Overview:</strong> While deep learning models, such as Convolutional Neural Networks (CNNs), offer remarkable predictive power, they often operate with inherent uncertainties. Our group is dedicated to developing and applying Uncertainty Quantification (UQ) techniques to measure and communicate the confidence of these models. By illuminating the "black box," we strive to make AI predictions more transparent, reliable, and trustworthy, particularly in high-stakes domains like healthcare and clinical diagnostics.</li>
-  </ul>
-
-  <hr>
-
-  <!-- ========================================== -->
-  <!-- SECTION 2: CONSULTING & INDUSTRY TRANSLATION  -->
-  <!-- ========================================== -->
-  <h2>Consulting & Industry Translation</h2>
-  <p>Beyond foundational academic research, our group is deeply committed to translating statistical data science and machine learning into actionable, high-impact solutions for the government, healthcare, and corporate sectors. Our industry engagements focus on building robust, ethical AI frameworks to solve complex, real-world challenges.</p>
-  
-  <h3>National AI Policy & Strategy</h3>
-  <ul>
-    <li><strong>National Artificial Intelligence Office (NAIO), Ministry of Digital Malaysia:</strong> I had the privilege of serving as the Education Sector Lead for the AI Talent Working Group. In this capacity, I was grateful to contribute to shaping Malaysia's national AI landscape and collaborating on the development of comprehensive AI literacy frameworks for the education sector.</li>
-  </ul>
-
-  <h3>Healthcare AI & Clinical Analytics</h3>
-  <ul>
-    <li><strong>Sengkang General Hospital, Singapore:</strong> Honored to serve as an Artificial Intelligence Research Fellow (2025), collaborating to drive advanced data solutions and analytics within clinical settings.</li>
-    <li><strong>Hospital Kajang & Hospital Dalat, Malaysia:</strong> Serving as an Artificial Intelligence Research Fellow (2025), focusing on the thoughtful implementation of AI and analytics initiatives to enhance hospital IT infrastructure and patient outcomes.</li>
-    <li><strong>Award-Winning Healthcare Collaboration:</strong> Deeply grateful to receive the Silver Medal at X-CIPTA (2025) for collaborative healthcare innovations developed alongside UNSW Sydney, Hospital Dalat, and UPM.</li>
-    <li><strong>SalamPro, Malaysia:</strong> Had the pleasure of acting as an Artificial Intelligence Medical Technology (AI MedTech) Trainer (2025), upskilling healthcare professionals in the application of emerging clinical technologies.</li>
-  </ul>
-
-  <h3>Corporate Data Science & Mentorship</h3>
-  <ul>
-    <li><strong>SAS Institute Australia & UNSW Sydney:</strong> Had the privilege of serving as a Project Advisor for the Work Integrated Learning (WIL) programme (2024), mentoring students on industry-integrated data analysis projects utilizing SAS enterprise tools.</li>
-    <li><strong>Corporate Analytics:</strong> Drawing on foundational industry experience from my tenure as a Technical (Analytics) Accountant at RHB Banking Group, I strive to bring practical, large-scale data insights to our academic and industry collaborations.</li>
-  </ul>
-
-  <hr>
-
-  <!-- ========================================== -->
-  <!-- SECTION 3: CURRENT STUDENTS & SUPERVISION  -->
-  <!-- ========================================== -->
-  <h2>Group Members & Supervision</h2>
-  
-  <p>I am deeply proud to mentor and collaborate with the next generation of data scientists and researchers. Our current and past group members include:</p>
-
-  <h3>PhD Candidates</h3>
-  <ul>
-    <li><strong>Dr. Ferwahn Fairis Ab Karim</strong> (Medicine & Health Sciences, UPM)<br>
-      <em>Role: Co-supervisor (with Assoc. Prof. Dr. Mohd Rafee Baharudin)</em>
-    </li>
-  </ul>
-
-  <h3>Master's by Research Candidates</h3>
-  <ul>
-    <li><strong>Muhammad Abbas</strong> (Statistics, UPM)<br>
-      <em>Role: Co-supervisor (with Dr. Mohd Shafie Mustafa & Dr. Farid Zamani Che Rose)</em>
-    </li>
-    <li><strong>Md Shakib</strong> (Statistics, UPM)<br>
-      <em>Role: Co-supervisor (with Dr. Farid Zamani Che Rose)</em>
-    </li>
-    <li><strong>Sheriff A. Bah</strong> (Computational Mathematics, Universitas Brawijaya, Indonesia)<br>
-      <em>Role: Co-supervisor (with Assoc. Prof. Dr. Syaiful Anam)</em>
-    </li>
-  </ul>
-
-  <h3>Honours Students</h3>
-  <h4>Completed</h4>
-  <ul>
-    <li><strong>Nur Zafnazuhani Jailani</strong> (BSc Statistics, UPM, Malaysia) – <em>Completed 2025</em></li>
-  </ul>
-  
-  <h4>Ongoing</h4>
-  <ul>
-    <li><strong>Giridarkhanna A/L Vijay Khanna</strong> (BSc Statistics, UPM, Malaysia) – <em>Started 2026</em></li>
-    <li><strong>Kevin Clement</strong> (BSc Statistics, UPM, Malaysia) – <em>Started 2026</em></li>
-    <li><strong>Lochanna Sengottaiyan</strong> (BSc Statistics, UPM, Malaysia) – <em>Started 2026</em></li>
-    <li><strong>Sametha Sivalingam</strong> (BSc Statistics, UPM, Malaysia) – <em>Started 2026</em></li>
-    <li><strong>Arman Azad Shahrezad</strong> (BSc Statistics, UPM, Malaysia) – <em>Started 2026</em></li>
-    <li><strong>Bashiri Surya</strong> (BSc Statistics, Universitas Airlangga, Indonesia) – <em>Started 2026</em></li>
-  </ul>
-
-  <h3>Research Interns</h3>
-  <ul>
-    <li><strong>Nur Hanisah</strong> (BSc Data Science, University of Sheffield, United Kingdom) – <em>Completed 2026</em></li>
-  </ul>
-
+<div class="sdsg-page" markdown="0">
+<header class="sdsg-brand" aria-label="Institutional identity"><img class="sdsg-upm" src="{{ '/images/sdsg/upm-logo.webp' | relative_url }}" alt="Universiti Putra Malaysia logo"><img class="sdsg-logo" src="{{ '/images/sdsg/group-logo.webp' | relative_url }}" alt="Statistical Data Science Group logo"></header>
+<section class="sdsg-hero" aria-labelledby="sdsg-hero-heading"><svg class="sdsg-hero-art" viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="sdsg-gridlines" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#89c2ff" stroke-opacity=".18"/></pattern><linearGradient id="sdsg-artfade"><stop stop-color="#0a2145" stop-opacity="0"/><stop offset="1" stop-color="#0a2145" stop-opacity="0"/></linearGradient></defs><rect width="480" height="360" fill="url(#sdsg-gridlines)"/><g fill="none" stroke="#8fddff" stroke-width="1.5" opacity=".7"><path d="M0 310C90 320 100 120 183 140S260 303 320 132 415 90 480 15"/><path d="M0 340C100 345 110 190 190 190S270 310 337 170 410 140 480 60" stroke-dasharray="5 8"/></g><g fill="#90dbff" opacity=".55"><rect x="232" y="246" width="27" height="100"/><rect x="266" y="216" width="27" height="130"/><rect x="300" y="173" width="27" height="173"/><rect x="334" y="126" width="27" height="220"/><rect x="368" y="65" width="27" height="281"/><rect x="402" y="112" width="27" height="234"/></g><g fill="#c4f0ff"><circle cx="183" cy="140" r="5"/><circle cx="320" cy="132" r="5"/><circle cx="435" cy="60" r="4"/></g></svg>
+<span class="sdsg-kicker">Research · Innovation · Collaboration</span>
+<h2 id="sdsg-hero-heading">Statistical foundations.<br><span>Intelligent solutions.</span><br>Real-world impact.</h2>
+<p>We develop statistical and artificial intelligence methodologies for large, complex data, connecting mathematical foundations with practical challenges in healthcare, climatology and astronomy.</p>
+<div class="sdsg-actions"><a class="sdsg-btn sdsg-btn-primary" href="#sdsg-join">Join our research group <span aria-hidden="true">↗</span></a><a class="sdsg-btn sdsg-btn-outline" href="#sdsg-research">Explore our research</a></div>
+<p class="sdsg-affiliation">Department of Mathematics and Statistics · Faculty of Science<br>Universiti Putra Malaysia · Serdang, Malaysia</p>
+</section>
+<div class="sdsg-facts" aria-label="Group overview"><div><strong>5 research themes</strong><span>Statistical methodology and intelligent learning</span></div><div><strong>3 application domains</strong><span>Healthcare, climatology and astronomy</span></div><div><strong>Interdisciplinary supervision</strong><span>Statistics, computing and domain expertise</span></div></div>
+<nav class="sdsg-nav" aria-label="Research group sections"><a href="#sdsg-about">About us</a><a href="#sdsg-research">Research</a><a href="#sdsg-domains">Application domains</a><a href="#sdsg-impact">Industry &amp; impact</a><a href="#sdsg-team">Our people</a><a href="#sdsg-join">Join us</a></nav>
+<section class="sdsg-section" id="sdsg-about"><span class="sdsg-kicker">01 / About the group</span><h2>Advancing the science behind data and AI</h2><p class="sdsg-intro">The Statistical Data Science Group brings together statistical modelling, mathematical reasoning, computational methods and machine learning to tackle problems that demand more than conventional data analysis. We aim to develop methods that are statistically principled, computationally efficient and useful in practice, while training the next generation of interdisciplinary researchers.</p><div class="sdsg-tags"><span class="sdsg-tag">Data Science</span><span class="sdsg-tag">Machine Learning</span><span class="sdsg-tag">Deep Learning</span><span class="sdsg-tag">Artificial Intelligence</span></div></section>
+<section class="sdsg-section" id="sdsg-research"><span class="sdsg-kicker">02 / Research focus</span><h2>From foundational methods to reliable AI</h2><p class="sdsg-intro">Our research spans five interconnected themes, from statistical methodology development to the design and evaluation of intelligent systems.</p><div class="sdsg-grid"><article class="sdsg-card "><span class="sdsg-num">01</span><h3>Statistical Methodology for Big Data</h3><p>Develop scalable statistical inference for massive, complex and high-dimensional datasets. Our interests include likelihood-based modelling, computational statistics, efficient estimation and principled model evaluation.</p><div class="sdsg-tags"><span class="sdsg-tag">Likelihood-based inference</span><span class="sdsg-tag">Scalable computation</span><span class="sdsg-tag">High-dimensional data</span></div></article><article class="sdsg-card "><span class="sdsg-num">02</span><h3>Symbolic Data Analysis</h3><p>Represent large datasets through informative summaries, including histograms and distribution-valued data. We investigate optimal symbolic designs and likelihood-based methods that balance statistical accuracy with computational efficiency.</p><div class="sdsg-tags"><span class="sdsg-tag">Histogram-valued data</span><span class="sdsg-tag">Optimal designs</span><span class="sdsg-tag">Symbolic likelihoods</span></div></article><article class="sdsg-card "><span class="sdsg-num">03</span><h3>Imbalanced Classification</h3><p>Develop learning strategies for rare but consequential events. Our research includes adaptive resampling, cost-sensitive learning, meta-learning and recommendation systems for structurally complex datasets.</p><div class="sdsg-tags"><span class="sdsg-tag">Rare-event learning</span><span class="sdsg-tag">Resampling</span><span class="sdsg-tag">Cost-sensitive learning</span></div></article><article class="sdsg-card "><span class="sdsg-num">04</span><h3>Deep Learning</h3><p>Develop and evaluate deep learning methods for complex data, with emphasis on statistical foundations, efficient representations and practical applications. We explore symbolic deep learning and models for high-dimensional and image data.</p><div class="sdsg-tags"><span class="sdsg-tag">Neural networks</span><span class="sdsg-tag">Symbolic deep learning</span><span class="sdsg-tag">Representation learning</span></div></article><article class="sdsg-card sdsg-wide-card"><span class="sdsg-num">05</span><h3>Uncertainty Quantification</h3><p>Develop methods to measure, assess and communicate predictive uncertainty, particularly for deep learning models in high-stakes applications. Our aim is to support more reliable, interpretable and transparent AI-assisted decisions.</p><div class="sdsg-tags"><span class="sdsg-tag">Predictive uncertainty</span><span class="sdsg-tag">Model reliability</span><span class="sdsg-tag">Trustworthy AI</span></div></article></div></section>
+<section class="sdsg-section" id="sdsg-domains"><span class="sdsg-kicker">03 / Application domains</span><h2>One research vision. Three scientific frontiers.</h2><p class="sdsg-intro">We work across disciplinary boundaries, bringing statistical and computational expertise to real scientific challenges through collaboration with domain specialists.</p><div class="sdsg-grid sdsg-three"><article class="sdsg-card sdsg-domain"><div class="sdsg-domain-art"><svg viewBox="0 0 300 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="140" fill="#123d62"/><g stroke="#78cce4" opacity=".23"><path d="M0 35H300M0 70H300M0 105H300M50 0V140M100 0V140M150 0V140M200 0V140M250 0V140"/></g><circle cx="150" cy="70" r="45" fill="#1a597e" stroke="#75cde3" stroke-width="1.4"/><path d="M150 44V96M124 70H176" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M0 108H40L50 93 62 119 77 68 91 108H112M188 108H218L229 90 242 113 255 99 270 108H300" fill="none" stroke="#83e8f5" stroke-width="2"/></svg></div><div class="sdsg-domain-body"><h3>Healthcare</h3><p>Statistical and AI methods for clinical data, medical imaging, patient monitoring and healthcare systems.</p><p><strong>Clinical analytics · Medical AI · Health data science</strong></p><div class="sdsg-partners"><strong>Research collaboration</strong><ul><li>Hospital Tengku Permaisuri Norashikin, Malaysia</li><li>Hospital Dalat, Malaysia</li><li>Sengkang General Hospital, Singapore</li></ul></div></div></article><article class="sdsg-card sdsg-domain"><div class="sdsg-domain-art"><svg viewBox="0 0 300 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="140" fill="#11637b"/><g fill="none" stroke="#a3e6e9" opacity=".44"><ellipse cx="150" cy="78" rx="97" ry="47"/><ellipse cx="150" cy="78" rx="97" ry="30"/><ellipse cx="150" cy="78" rx="51" ry="47"/><ellipse cx="150" cy="78" rx="20" ry="47"/><path d="M53 78H247M150 31V125"/></g><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"><path d="M31 49C63 26 94 41 110 33S148 11 167 27 207 39 230 23 260 17 280 34"/><path d="M26 61C65 38 85 59 111 45S155 26 172 40 209 50 232 39 264 29 282 46" opacity=".5"/></g><circle cx="230" cy="23" r="4" fill="#fff"/></svg></div><div class="sdsg-domain-body"><h3>Climatology</h3><p>Statistical modelling and machine learning for weather and climate data, environmental variability and extreme events.</p><p><strong>Climate modelling · Spatiotemporal data · Environmental risk</strong></p><div class="sdsg-partners"><strong>Research collaboration</strong><ul><li><a href="https://www.met.gov.my/en/">Malaysian Meteorological Department (MET Malaysia)</a></li></ul></div></div></article><article class="sdsg-card sdsg-domain"><div class="sdsg-domain-art"><svg viewBox="0 0 300 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="140" fill="#19264f"/><g fill="#d9e7ff"><circle cx="31" cy="25" r="1.3"/><circle cx="75" cy="49" r="2"/><circle cx="113" cy="12" r="1.2"/><circle cx="215" cy="27" r="1.5"/><circle cx="273" cy="58" r="2"/><circle cx="247" cy="116" r="1.5"/><circle cx="42" cy="108" r="1.5"/><circle cx="182" cy="125" r="1.2"/><circle cx="285" cy="17" r="1.4"/></g><g transform="rotate(-25 150 70)" fill="none" stroke="#a8bfff"><ellipse cx="150" cy="70" rx="106" ry="27" opacity=".5"/><ellipse cx="150" cy="70" rx="76" ry="20" opacity=".75"/><ellipse cx="150" cy="70" rx="53" ry="14"/></g><circle cx="150" cy="70" r="32" fill="#465cb0"/><path d="M123 62Q150 51 178 66M123 77Q150 65 178 78" stroke="#b5c6fa" stroke-width="2" fill="none" opacity=".8"/><circle cx="237" cy="28" r="5" fill="#d5e8ff"/></svg></div><div class="sdsg-domain-body"><h3>Astronomy</h3><p>Explore scalable statistical and machine learning methods for large astronomical datasets, source classification and time-dependent observations.</p><p><strong>Astronomical data science · Time series · Large-scale inference</strong></p><div class="sdsg-partners"><strong>Research collaboration</strong><ul><li><a href="https://www.unisza.edu.my/faculties/east-coast-environmental-research-intitute-eseri/">East Coast Environmental Research Institute (ESERI), UniSZA</a></li></ul></div></div></article></div></section>
+<section class="sdsg-section" id="sdsg-impact"><span class="sdsg-kicker">04 / Consulting &amp; industry translation</span><h2>Research that extends beyond academia</h2><p class="sdsg-intro">We aim to translate methodological research into useful analytical tools, responsible AI and evidence-informed decisions for healthcare, government and industry. Selected engagements by the group leader include:</p><div class="sdsg-grid">
+<article class="sdsg-card"><span class="sdsg-num">PUBLIC POLICY</span><h3>National AI policy &amp; strategy</h3><p>Education Sector Lead, AI Talent Working Group, National Artificial Intelligence Office (NAIO), Ministry of Digital Malaysia (2025). Contributions focused on AI talent development and AI literacy in education.</p></article>
+<article class="sdsg-card"><span class="sdsg-num">HEALTHCARE</span><h3>Clinical analytics &amp; AI translation</h3><p>AI Research Fellow engagements at Sengkang General Hospital, Hospital Kajang and Hospital Dalat (2025), and AI MedTech training with SalamPro (2025).</p></article>
+<article class="sdsg-card"><span class="sdsg-num">RECOGNITION</span><h3>Collaborative healthcare innovation</h3><p>Silver Medal, X-CIPTA (2025), for collaborative healthcare innovation involving UNSW Sydney, Hospital Dalat and Universiti Putra Malaysia.</p></article>
+<article class="sdsg-card"><span class="sdsg-num">INDUSTRY</span><h3>Corporate analytics &amp; mentorship</h3><p>Work Integrated Learning project advising at UNSW Sydney in collaboration with SAS Institute Australia (2024), complemented by prior analytics experience at RHB Banking Group.</p></article></div></section>
+<section class="sdsg-section" id="sdsg-team"><span class="sdsg-kicker">05 / Our people</span><h2>A growing community of researchers</h2><p class="sdsg-intro">Our research environment welcomes students from different disciplines and institutions. We value rigorous thinking, open collaboration and curiosity.</p>
+<div class="sdsg-feature"><div><span class="sdsg-kicker">Group leader</span><h3>Dr. Ahmad Hakiim Jamaluddin</h3><p>Senior Lecturer in Statistics and Data Science<br>Department of Mathematics and Statistics<br>Faculty of Science, Universiti Putra Malaysia</p><div class="sdsg-tags"><span class="sdsg-tag">PhD · UNSW Sydney, Australia</span></div></div><div class="sdsg-lead-details"><p><strong>Research expertise</strong><br>Statistical methodology, symbolic data analysis, machine learning and healthcare data science.</p><p><a href="https://hakiimj.github.io/">Academic profile ↗</a><br><a href="mailto:ahmadhakiim@upm.edu.my">ahmadhakiim@upm.edu.my</a></p></div></div>
+<h3 class="sdsg-subhead">PhD candidates <span class="sdsg-count">01</span></h3><div class="sdsg-people"><article class="sdsg-person"><h4>Dr. Ferwahn Fairis Ab Karim</h4><p>Medicine &amp; Health Sciences, UPM</p><span class="sdsg-role">Co-supervisor with Assoc. Prof. Dr. Mohd Rafee Baharudin</span></article></div><h3 class="sdsg-subhead">Master’s by Research candidates <span class="sdsg-count">03</span></h3><div class="sdsg-people"><article class="sdsg-person"><h4>Muhammad Abbas</h4><p>Statistics, UPM</p><span class="sdsg-role">Co-supervisor with Dr. Mohd Shafie Mustafa &amp; Dr. Farid Zamani Che Rose</span></article><article class="sdsg-person"><h4>Md Shakib</h4><p>Statistics, UPM</p><span class="sdsg-role">Co-supervisor with Dr. Farid Zamani Che Rose</span></article><article class="sdsg-person"><h4>Sheriff A. Bah</h4><p>Computational Mathematics, Universitas Brawijaya, Indonesia</p><span class="sdsg-role">Co-supervisor with Assoc. Prof. Dr. Syaiful Anam</span></article></div><h3 class="sdsg-subhead">Honours students · Ongoing <span class="sdsg-count">06</span></h3><div class="sdsg-people"><article class="sdsg-person"><h4>Giridarkanna A/L Vijay Khanna</h4><p>BSc Statistics, UPM, Malaysia</p><span class="sdsg-role">Started 2026</span></article><article class="sdsg-person"><h4>Kevin Clement</h4><p>BSc Statistics, UPM, Malaysia</p><span class="sdsg-role">Started 2026</span></article><article class="sdsg-person"><h4>Lochanna Sengottaiyan</h4><p>BSc Statistics, UPM, Malaysia</p><span class="sdsg-role">Started 2026</span></article><article class="sdsg-person"><h4>Sametha Sivalingam</h4><p>BSc Statistics, UPM, Malaysia</p><span class="sdsg-role">Started 2026</span></article><article class="sdsg-person"><h4>Arman Azad Shahrezad</h4><p>BSc Statistics, UPM, Malaysia</p><span class="sdsg-role">Started 2026</span></article><article class="sdsg-person"><h4>Bashiri Surya</h4><p>BSc Statistics, Universitas Airlangga, Indonesia</p><span class="sdsg-role">Started 2026</span></article></div><h3 class="sdsg-subhead">Alumni &amp; completed research internships <span class="sdsg-count">02</span></h3><div class="sdsg-people"><article class="sdsg-person"><h4>Nur Zafnazuhani Jailani</h4><p>BSc Statistics, UPM, Malaysia</p><span class="sdsg-role">Honours student · Completed 2025</span></article><article class="sdsg-person"><h4>Nur Hanisah</h4><p>BSc Data Science, University of Sheffield, United Kingdom</p><span class="sdsg-role">Research intern · Completed 2026</span></article></div></section>
+<section class="sdsg-section sdsg-join" id="sdsg-join"><span class="sdsg-kicker">06 / Research opportunities</span><h2>Build your future in data science and AI.</h2><p>Interested in developing new statistical methodologies, working with real scientific data or translating AI research into practical systems? We welcome enquiries from motivated students, prospective researchers and academic or industry collaborators.</p><div class="sdsg-join-grid">
+<div class="sdsg-join-card"><h3>Research internships</h3><p>Work on statistical methodology and applied AI projects, with the aim of contributing to academic publications and gaining hands-on system development experience.</p><ul><li>Research supervision in mathematics and statistics</li><li>Software engineering guidance</li><li>Domain expertise in healthcare and astronomy</li></ul></div>
+<div class="sdsg-join-card"><h3>Who should apply?</h3><p>Students and graduates in Statistics, Mathematics, Data Science, Computer Science, Engineering or related disciplines.</p><p>We particularly encourage applicants who wish to transition from another scientific or technical discipline into data science and AI.</p></div>
+<div class="sdsg-join-card"><h3>Postgraduate research</h3><p>Enquire about Master's by Research and PhD supervision in statistical methodology, data science and interdisciplinary applications.</p></div>
+<div class="sdsg-join-card"><h3>Research &amp; industry collaboration</h3><p>We welcome discussion with researchers, healthcare professionals, software engineers, government agencies and industry teams interested in joint research or analytical system development.</p></div></div>
+<div class="sdsg-actions"><a class="sdsg-btn sdsg-btn-primary" href="mailto:ahmadhakiim@upm.edu.my?subject=Research%20Internship%20Enquiry">Enquire about internships ↗</a><a class="sdsg-btn sdsg-btn-outline" href="mailto:ahmadhakiim@upm.edu.my?subject=Research%20Collaboration%20Enquiry">Discuss collaboration</a></div>
+<p class="sdsg-contact">Contact: <a href="mailto:ahmadhakiim@upm.edu.my">ahmadhakiim@upm.edu.my</a><br>For student enquiries, please include a brief introduction, your CV, research interests and proposed availability.</p></section>
+<footer class="sdsg-footer"><span>Statistical Data Science Group · Universiti Putra Malaysia</span><a href="#sdsg-hero-heading">Back to top ↑</a></footer>
 </div>
