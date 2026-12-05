@@ -185,6 +185,7 @@ redirect_from:
   <h3 class="hl-subhead">International research attachments</h3>
   <div class="hl-grid">
     <article class="hl-person"><h4>Sheriff A. Bah</h4><p>MSc Mathematics (Intelligent Computing and Data Science), Universitas Brawijaya, Indonesia</p><p class="hl-meta">Research attachment · Co-supervision with Assoc. Prof. Dr. Syaiful Anam</p><p>Research focus: Margin behaviour and generalisation of support vector machines in high-dimensional settings.</p></article>
+    <article class="hl-person"><h4>Desy Lusiyanti</h4><p>PhD Mathematics (Intelligent Computing and Data Science), Universitas Brawijaya, Indonesia</p><p class="hl-meta">Research attachment · Co-supervision with Assoc. Prof. Dr. Syaiful Anam</p><p>Research focus: Imbalanced classification and deep learning.</p></article>
   </div>
   <h3 class="hl-subhead">Undergraduate honours research</h3>
   <div class="hl-grid">
