@@ -189,7 +189,7 @@ redirect_from:
   </div>
   <h3 class="hl-subhead">Undergraduate honours research</h3>
   <div class="hl-grid">
-    <article class="hl-person"><h4>Giridarkanna A/L Vijay Khanna</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
+    <article class="hl-person"><h4>Giridarkhanna A/L Vijay Khanna</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
     <article class="hl-person"><h4>Kevin Clement</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
     <article class="hl-person"><h4>Lochanna Sengottaiyan</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
     <article class="hl-person"><h4>Sametha Sivalingam</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
