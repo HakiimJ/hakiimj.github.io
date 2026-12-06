@@ -189,12 +189,12 @@ redirect_from:
   </div>
   <h3 class="hl-subhead">Undergraduate honours research</h3>
   <div class="hl-grid">
-    <article class="hl-person"><h4>Giridarkanna A/L Vijay Khanna</h4><p>BSc Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
-    <article class="hl-person"><h4>Kevin Clement</h4><p>BSc Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
-    <article class="hl-person"><h4>Lochanna Sengottaiyan</h4><p>BSc Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
-    <article class="hl-person"><h4>Sametha Sivalingam</h4><p>BSc Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
-    <article class="hl-person"><h4>Arman Azad Shahrezad</h4><p>BSc Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
-    <article class="hl-person"><h4>Bashiri Surya</h4><p>BSc Statistics, Universitas Airlangga, Indonesia</p><p class="hl-meta">Started 2026</p></article>
+    <article class="hl-person"><h4>Giridarkanna A/L Vijay Khanna</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
+    <article class="hl-person"><h4>Kevin Clement</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
+    <article class="hl-person"><h4>Lochanna Sengottaiyan</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
+    <article class="hl-person"><h4>Sametha Sivalingam</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
+    <article class="hl-person"><h4>Arman Azad Shahrezad</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
+    <article class="hl-person"><h4>Bashiri Surya</h4><p>BSc (Hons) Statistics, Universitas Airlangga, Indonesia</p><p class="hl-meta">Started 2026</p></article>
   </div>
   <h3 class="hl-subhead">Incoming research interns</h3>
   <div class="hl-grid">
@@ -202,7 +202,7 @@ redirect_from:
   </div>
   <h3 class="hl-subhead">Alumni and completed research internships</h3>
   <div class="hl-grid">
-    <article class="hl-person"><h4>Nur Zafnazuhani Jailani</h4><p>BSc Statistics, UPM, Malaysia</p><p class="hl-meta">Honours research · Completed 2026</p></article>
+    <article class="hl-person"><h4>Nur Zafnazuhani Jailani</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p><p class="hl-meta">Honours research · Completed 2026</p></article>
     <article class="hl-person"><h4>Nur Hanisah Wazir</h4><p>BSc Data Science, University of Sheffield, UK</p><p class="hl-meta">Research internship · Completed 2026</p></article>
   </div>
 </section>
