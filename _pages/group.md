@@ -203,7 +203,7 @@ redirect_from:
   <h3 class="hl-subhead">Alumni and completed research internships</h3>
   <div class="hl-grid">
     <article class="hl-person"><h4>Nur Zafnazuhani Jailani</h4><p>BSc Statistics, UPM, Malaysia</p><p class="hl-meta">Honours research · Completed 2026</p></article>
-    <article class="hl-person"><h4>Nur Hanisah</h4><p>BSc Data Science, University of Sheffield, UK</p><p class="hl-meta">Research internship · Completed 2026</p></article>
+    <article class="hl-person"><h4>Nur Hanisah Wazir</h4><p>BSc Data Science, University of Sheffield, UK</p><p class="hl-meta">Research internship · Completed 2026</p></article>
   </div>
 </section>
 
