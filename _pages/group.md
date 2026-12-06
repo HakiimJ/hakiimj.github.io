@@ -196,7 +196,7 @@ redirect_from:
     <article class="hl-person"><h4>Arman Azad Shahrezad</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
     <article class="hl-person"><h4>Bashiri Surya</h4><p>BSc (Hons) Statistics, Universitas Airlangga, Indonesia</p><p class="hl-meta">Started 2026</p></article>
   </div>
-  <h3 class="hl-subhead">Incoming research interns</h3>
+  <h3 class="hl-subhead">Research interns</h3>
   <div class="hl-grid">
     <article class="hl-person"><h4>Afdam Daniel Halid</h4><p>BSc (Hons) Mathematics, Universiti Teknologi Malaysia (UTM)</p><p class="hl-meta">Incoming research intern · 2027</p></article>
   </div>
