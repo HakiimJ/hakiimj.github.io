@@ -108,7 +108,7 @@ redirect_from:
 </aside>
 
 <nav class="hl-nav" aria-label="Lab page navigation">
-  <a href="#lab-about">About</a><a href="#lab-research">Research</a><a href="#lab-applications">Applications</a><a href="#lab-projects">Projects</a><a href="#lab-publications">Publications</a><a href="#lab-people">People</a><a href="#lab-activities">Activities</a><a href="#lab-join">Join us</a>
+  <a href="#lab-about">About</a><a href="#lab-research">Research</a><a href="#lab-applications">Applications</a><a href="#lab-projects">Projects</a><a href="#lab-publications">Publications</a><a href="#lab-people">People</a><a href="#lab-activities">Activities</a><a href="#lab-funded-opportunities">Funded opportunities</a><a href="#lab-join">Join us</a>
 </nav>
 
 <section class="hl-section" id="lab-about">
@@ -196,6 +196,10 @@ redirect_from:
     <article class="hl-person"><h4>Arman Azad Shahrezad</h4><p>BSc Statistics, UPM, Malaysia</p><p class="hl-meta">Started 2026</p></article>
     <article class="hl-person"><h4>Bashiri Surya</h4><p>BSc Statistics, Universitas Airlangga, Indonesia</p><p class="hl-meta">Started 2026</p></article>
   </div>
+  <h3 class="hl-subhead">Incoming research interns (2027)</h3>
+  <div class="hl-grid">
+    <article class="hl-person"><h4>Afdam Daniel Halid</h4><p>BSc (Hons) Mathematics, Universiti Teknologi Malaysia (UTM)</p><p class="hl-meta">Incoming research intern · 2027</p></article>
+  </div>
   <h3 class="hl-subhead">Alumni and completed research internships</h3>
   <div class="hl-grid">
     <article class="hl-person"><h4>Nur Zafnazuhani Jailani</h4><p>BSc Statistics, UPM, Malaysia</p><p class="hl-meta">Honours research · Completed 2026</p></article>
@@ -218,6 +222,30 @@ redirect_from:
     <article class="hl-card"><h4>Clinical analytics and AI translation</h4><p>AI research engagements at Sengkang General Hospital, Hospital Kajang and Hospital Dalat, and AI MedTech training with SalamPro (2025).</p></article>
     <article class="hl-card"><h4>Collaborative healthcare innovation</h4><p>Statistical and computational research in collaboration with healthcare professionals and technical teams.</p></article>
     <article class="hl-card"><h4>Corporate analytics and mentorship</h4><p>Work Integrated Learning project advising at UNSW Sydney in collaboration with SAS Institute Australia (2024), complemented by prior banking analytics experience.</p></article>
+  </div>
+</section>
+
+<section class="hl-section" id="lab-funded-opportunities" aria-labelledby="lab-funded-opportunities-title">
+  <h2 id="lab-funded-opportunities-title">Funded research opportunities</h2>
+  <p class="hl-intro">Calls for funded postgraduate research and research internships at Hakiim Lab, including application periods and selection updates.</p>
+  <h3 class="hl-subhead">Previous calls</h3>
+  <div class="hl-grid">
+    <article class="hl-card">
+      <p class="hl-kicker">Postgraduate research · 2026</p>
+      <h3>Call for a funded MSc (Statistics)</h3>
+      <p class="hl-meta">Applications closed</p>
+      <p><strong>Research area:</strong> Symbolic data analysis and deep learning</p>
+      <p><strong>Application period:</strong><br><time datetime="2026-10-01">1 October 2026</time> – <time datetime="2026-11-30">30 November 2026</time></p>
+      <p><strong>Results announced:</strong> <time datetime="2026-12-01">1 December 2026</time></p>
+    </article>
+    <article class="hl-card">
+      <p class="hl-kicker">Research internship · 2026</p>
+      <h3>Call for a funded research internship</h3>
+      <p class="hl-meta">Applications closed</p>
+      <p><strong>Research area:</strong> Deep learning and healthcare analytics</p>
+      <p><strong>Application period:</strong><br><time datetime="2026-10-01">1 October 2026</time> – <time datetime="2026-11-30">30 November 2026</time></p>
+      <p><strong>Results announced:</strong> <time datetime="2026-12-01">1 December 2026</time></p>
+    </article>
   </div>
 </section>
 
