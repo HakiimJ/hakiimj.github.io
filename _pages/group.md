@@ -173,9 +173,19 @@ redirect_from:
     <div><p class="hl-kicker">Lab lead</p><h3>Dr. Ahmad Hakiim Jamaluddin</h3><p>Senior Lecturer in Statistics and Data Science<br>PhD, Mathematics and Statistics, UNSW Sydney, Australia</p><p>Department of Mathematics and Statistics, Faculty of Science, Universiti Putra Malaysia.</p><p><a href="{{ '/' | relative_url }}">Academic profile</a> · <a href="https://scholar.google.com/citations?user=F8M1UL8AAAAJ">Google Scholar</a> · <a href="mailto:ahmadhakiim@upm.edu.my">Email</a></p></div>
   </div>
   <h3 class="hl-subhead">Doctoral research</h3>
-  <div class="hl-grid">
-    <article class="hl-person"><h4>Dr. Ferwahn Fairis Ab Karim</h4><p>Medicine and Health Sciences, UPM</p><p class="hl-meta">Co-supervision with Assoc. Prof. Dr. Mohd Rafee Baharudin</p></article>
-  </div>
+<div class="hl-grid">
+  <article class="hl-person">
+    <h4>Dr. Ferwahn Fairis Ab Karim</h4>
+    <p>Medicine and Health Sciences, UPM</p>
+    <p class="hl-meta">Co-supervision with Assoc. Prof. Dr. Mohd Rafee Baharudin</p>
+  </article>
+  <article class="hl-person">
+    <h4>Maitha Allawati</h4>
+    <p>Incoming PhD Statistics student, UPM</p>
+    <p class="hl-meta">Commencing 2027</p>
+    <p>Research focus: Deep learning.</p>
+  </article>
+</div>
   <h3 class="hl-subhead">Master’s by research</h3>
   <div class="hl-grid">
     <article class="hl-person"><h4>Muhammad Abbas</h4><p>Statistics, UPM</p><p class="hl-meta">Co-supervision with Dr. Mohd Shafie Mustafa and Dr. Farid Zamani Che Rose</p></article>
