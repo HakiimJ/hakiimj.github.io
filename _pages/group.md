@@ -182,7 +182,7 @@ redirect_from:
   <article class="hl-person">
     <h4>Maitha Allawati</h4>
     <p>Incoming PhD Statistics student, UPM</p>
-    <p class="hl-meta">Commencing 2027</p>
+    <p class="hl-meta">Commencing 2027</p><p class="hl-meta">MSc Applied Statistics, UPM</p>
     <p>Research focus: Deep learning.</p>
   </article>
 </div>
@@ -190,7 +190,7 @@ redirect_from:
   <div class="hl-grid">
     <article class="hl-person"><h4>Muhammad Abbas</h4><p>Statistics, UPM</p><p class="hl-meta">Co-supervision with Dr. Mohd Shafie Mustafa and Dr. Farid Zamani Che Rose</p></article>
     <article class="hl-person"><h4>Md Shakib</h4><p>Statistics, UPM</p><p class="hl-meta">Co-supervision with Dr. Farid Zamani Che Rose</p></article>
-    <article class="hl-person"><h4>Imaduddin Mohd Salleh</h4><p>Incoming MSc Statistics candidate, UPM</p><p class="hl-meta">BSc (Hons) Physics, University of Edinburgh, UK · 2027</p><p>Research focus: Developing symbolic deep learning for histogram-valued data.</p></article>
+    <article class="hl-person"><h4>Imaduddin Mohd Salleh</h4><p>Incoming MSc Statistics candidate, UPM</p><p class="hl-meta">Commencing 2027</p><p class="hl-meta">BSc (Hons) Physics, University of Edinburgh, UK</p><p>Research focus: Developing symbolic deep learning for histogram-valued data.</p></article>
   </div>
   <h3 class="hl-subhead">International research attachments</h3>
   <div class="hl-grid">
