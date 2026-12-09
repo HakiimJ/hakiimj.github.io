@@ -233,7 +233,7 @@ redirect_from:
 
 </div>
 
-  <h3 class="hl-subhead">Alumni and completed research internships (2026)</h3>
+  <h3 class="hl-subhead">Alumni and completed research internships</h3>
   <div class="hl-grid">
     <article class="hl-person">
       <h4>Nur Zafnazuhani Jailani</h4>
