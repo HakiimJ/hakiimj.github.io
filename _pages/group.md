@@ -4,7 +4,7 @@ title: "Hakiim Lab"
 permalink: /lab/
 author_profile: false
 classes: wide
-excerpt: "Hakiim Lab conducts research in statistical methodology, symbolic data analysis and statistical machine learning at Universiti Putra Malaysia."
+excerpt: "Hakiim Lab conducts research in symbolic data analysis, statistical machine learning and deep learning at Universiti Putra Malaysia."
 redirect_from:
   - /group/
 ---
@@ -93,7 +93,7 @@ redirect_from:
     <p class="hl-kicker">Department of Mathematics and Statistics · Faculty of Science</p>
     <h2 id="lab-heading">Statistical inference for complex data</h2>
     <p class="hl-lead">We develop statistical and computational methods for large, complex and aggregated data.</p>
-    <p>Our research connects statistical inference, symbolic representations and machine learning with scientific problems in healthcare, climatology and astronomy. We investigate how data can be represented and modelled efficiently while preserving the information needed for reliable inference.</p>
+    <p>Our research connects symbolic data analysis, statistical machine learning and deep learning with scientific problems in healthcare, climatology and astronomy. We investigate how data can be represented and modelled efficiently while preserving the information needed for reliable inference.</p>
     <div class="hl-actions"><a class="hl-btn hl-primary" href="#lab-people">Meet the lab</a><a class="hl-btn" href="#lab-join">Research opportunities</a></div>
   </div>
   <figure class="hl-figure">
@@ -113,25 +113,29 @@ redirect_from:
 
 <section class="hl-section" id="lab-about">
   <h2>About the lab</h2>
-  <p>Hakiim Lab is led by Dr. Ahmad Hakiim Jamaluddin, Senior Lecturer in Statistics and Data Science at Universiti Putra Malaysia. Our work centres on statistical methodology, with particular emphasis on symbolic data analysis, computational statistics, statistical machine learning and uncertainty quantification.</p>
+  <p>Hakiim Lab is led by Dr. Ahmad Hakiim Jamaluddin, Senior Lecturer in Statistics and Data Science at Universiti Putra Malaysia. Our work centres on three complementary research areas: symbolic data analysis, statistical machine learning and deep learning.</p>
   <p>We study the trade-offs between information retention, estimation accuracy and computational cost. Our approach combines mathematical derivation, simulation studies, reproducible computation and evaluation using scientific datasets. We welcome research across statistics, mathematics and computing, including collaborations with domain specialists.</p>
 </section>
 
 <section class="hl-section" id="lab-research">
   <h2>Research themes</h2>
-  <p class="hl-intro">Our research focuses on the statistical principles underlying scalable inference and reliable learning from complex data.</p>
-  <div class="hl-grid">
-    <article class="hl-card"><p class="hl-kicker">01</p><h3>Symbolic data analysis</h3><p>Likelihood-based inference for histogram-valued, interval-valued and distribution-valued data, optimal symbolic designs and statistical properties of estimators derived from aggregated observations.</p></article>
-    <article class="hl-card"><p class="hl-kicker">02</p><h3>Statistical methodology and computation</h3><p>Likelihood and composite-likelihood methods, Bayesian inference, MCMC, numerical optimisation and efficient computational strategies for large and high-dimensional datasets.</p></article>
-    <article class="hl-card"><p class="hl-kicker">03</p><h3>Statistical machine learning</h3><p>Imbalanced classification, adaptive resampling, rare-event learning, predictive modelling and evaluation of model generalisation under complex data structures.</p></article>
-    <article class="hl-card"><p class="hl-kicker">04</p><h3>Symbolic deep learning</h3><p>Learning from aggregated and distribution-valued inputs, with an emphasis on information-preserving representations and statistically principled neural network architectures.</p></article>
-    <article class="hl-card"><p class="hl-kicker">05</p><h3>Uncertainty quantification</h3><p>Assessment of predictive uncertainty, reliability, calibration and interpretability in statistical and machine learning models, particularly for high-stakes scientific applications.</p></article>
-    <article class="hl-card"><p class="hl-kicker">06</p><h3>Privacy-preserving statistical learning</h3><p>Federated modelling and symbolic inference for distributed data, with applications in electronic health records and patient monitoring.</p></article>
-  </div>
-  <h3 class="hl-subhead">Methodological directions</h3>
-  <div class="hl-grid">
-    <article class="hl-card"><h4>Symbolic likelihoods for complex models</h4><p>Extending symbolic inference to mixture models, time series, volatility models and extreme value distributions. We study the conditions under which aggregation preserves the information required for estimation.</p></article>
-    <article class="hl-card"><h4>Optimal representations and benchmarking</h4><p>Investigating how the resolution and structure of symbolic summaries affect inference, prediction and computational cost, using classical methods as benchmarks.</p></article>
+  <p class="hl-intro">Our research focuses on three complementary areas of statistical inference and learning from complex data.</p>
+  <div class="hl-grid hl-three">
+    <article class="hl-card">
+      <p class="hl-kicker">01</p>
+      <h3>Symbolic data analysis</h3>
+      <p>Development of statistical inference methods for histogram-valued, interval-valued and distribution-valued data, with emphasis on symbolic likelihoods, optimal data representations and scalable statistical computation.</p>
+    </article>
+    <article class="hl-card">
+      <p class="hl-kicker">02</p>
+      <h3>Statistical machine learning</h3>
+      <p>Development of statistically principled learning methods for complex and high-dimensional data, with emphasis on imbalanced classification, adaptive resampling, predictive modelling and uncertainty quantification.</p>
+    </article>
+    <article class="hl-card">
+      <p class="hl-kicker">03</p>
+      <h3>Deep learning</h3>
+      <p>Development of deep learning methodologies for complex and aggregated data, including symbolic deep learning, federated learning and reliable neural network models.</p>
+    </article>
   </div>
 </section>
 
