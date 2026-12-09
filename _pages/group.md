@@ -207,14 +207,27 @@ redirect_from:
     <article class="hl-person"><h4>Bashiri Surya</h4><p>BSc (Hons) Statistics, Universitas Airlangga, Indonesia</p><p class="hl-meta">Started 2026</p></article>
   </div>
   <h3 class="hl-subhead">Research interns</h3>
-  <div class="hl-grid">
-    <article class="hl-person"><h4>Afdam Daniel Halid</h4><p>BSc (Hons) Mathematics, Universiti Teknologi Malaysia (UTM)</p><p class="hl-meta">Incoming research intern · 2027</p></article>
-  </div>
-  <h3 class="hl-subhead">Alumni and completed research internships</h3>
-  <div class="hl-grid">
-    <article class="hl-person"><h4>Nur Zafnazuhani Jailani</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p><p class="hl-meta">Honours research · Completed 2026</p></article>
-    <article class="hl-person"><h4>Nur Hanisah Wazir</h4><p>BSc Data Science, University of Sheffield, UK</p><p class="hl-meta">Research internship · Completed 2026</p></article>
-  </div>
+<div class="hl-grid">
+
+  <article class="hl-person">
+    <h4>Afdam Daniel Halid</h4>
+    <p>BSc (Hons) Mathematics, Universiti Teknologi Malaysia (UTM)</p>
+    <p class="hl-meta">Incoming research intern · 2027</p>
+  </article>
+
+  <article class="hl-person">
+    <h4>Maryam Mohamed</h4>
+    <p>Master of Artificial Intelligence, Monash University Malaysia</p>
+    <p class="hl-meta">Research intern</p>
+  </article>
+
+  <article class="hl-person">
+    <h4>Oluwafemi Ayoola</h4>
+    <p>BSc Statistics, Federal University of Agriculture, Nigeria</p>
+    <p class="hl-meta">Research intern</p>
+  </article>
+
+</div>
 </section>
 
 <section class="hl-section" id="lab-activities">
