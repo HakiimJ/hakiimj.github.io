@@ -237,12 +237,12 @@ redirect_from:
   <div class="hl-grid">
     <article class="hl-person">
       <h4>Nur Zafnazuhani Jailani</h4>
-      <p>Honours research, Universiti Putra Malaysia (UPM)</p>
+      <p>Honours research, BSc (Hons) Statistics, Universiti Putra Malaysia (UPM)</p>
       <p class="hl-meta">Completed 2026</p>
     </article>
     <article class="hl-person">
       <h4>Nur Hanisah Wazir</h4>
-      <p>University of Sheffield, UK</p>
+      <p>BSc Data Science, University of Sheffield, UK</p>
       <p class="hl-meta">Research internship · Completed 2026</p>
       <p>Developed system: <a href="https://glaucoma-dashboard.streamlit.app/">Glaucoma Analytics Dashboard</a>.</p>
       <p><a href="https://www.linkedin.com/in/hanisahwazir/">LinkedIn</a></p>
