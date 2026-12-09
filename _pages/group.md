@@ -113,7 +113,7 @@ redirect_from:
 
 <section class="hl-section" id="lab-about">
   <h2>About the lab</h2>
-  <p>Hakiim Lab is led by Dr. Ahmad Hakiim Jamaluddin, Senior Lecturer in Statistics and Data Science at Universiti Putra Malaysia. Our work centres on three complementary research areas: symbolic data analysis, statistical machine learning and statistical deep learning.</p>
+  <p>Hakiim Lab is led by Dr. Ahmad Hakiim Jamaluddin, Senior Lecturer in Statistics and Data Science at Universiti Putra Malaysia. Our work centres on three complementary research areas: symbolic data analysis, statistical machine learning and deep learning.</p>
   <p>We study the trade-offs between information retention, estimation accuracy and computational cost. Our approach combines mathematical derivation, simulation studies, reproducible computation and evaluation using scientific datasets. We welcome research across statistics, mathematics and computing, including collaborations with domain specialists.</p>
 </section>
 
@@ -133,7 +133,7 @@ redirect_from:
     </article>
     <article class="hl-card">
       <p class="hl-kicker">03</p>
-      <h3>Statistical deep learning</h3>
+      <h3>Deep learning</h3>
       <p>Development of deep learning methodologies for complex and aggregated data, including symbolic deep learning, federated learning and reliable neural network models.</p>
     </article>
   </div>
