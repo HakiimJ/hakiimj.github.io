@@ -237,7 +237,7 @@ redirect_from:
   <div class="hl-grid">
     <article class="hl-person">
       <h4>Nur Zafnazuhani Jailani</h4>
-      <p>Honours research, BSc (Hons) Statistics, Universiti Putra Malaysia (UPM)</p>
+      <p>Honours research, BSc (Hons) Statistics, UPM</p>
       <p class="hl-meta">Completed 2026</p>
     </article>
     <article class="hl-person">
