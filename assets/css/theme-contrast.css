@@ -30,7 +30,8 @@ html:not([data-theme="dark"]) {
     --hj-focus: #f2cf83;
 
     /* AcademicPages masthead, sidebar, footer, tables, code and links. */
-    --global-base-color: var(--hj-link);
+    --global-base-color: #315b84;
+    --global-toc-bg-color: var(--hj-surface);
     --global-bg-color: var(--hj-bg);
     --global-footer-bg-color: var(--hj-bg);
     --global-border-color: var(--hj-border);
@@ -148,23 +149,15 @@ html:not([data-theme="dark"]) {
   /* Lab's inline SVG has literal light-mode colours. Only the schematic
      is recoloured; unrelated SVG icons and logos remain untouched. */
   html[data-theme="dark"] .hl-page .hl-figure svg [stroke="#dce2e8"] { stroke: var(--hj-border); }
-  html[data-theme="dark"] .hl-page .hl-figure svg [fill="#b8c9da"] { fill: #476682; }
+  html[data-theme="dark"] .hl-page .hl-figure svg [fill="#b8c9da"] { fill: #7196ba; }
   html[data-theme="dark"] .hl-page .hl-figure svg [stroke="#fff"] { stroke: var(--hj-raised); }
   html[data-theme="dark"] .hl-page .hl-figure svg [stroke="#245786"] { stroke: var(--hj-hover); }
   html[data-theme="dark"] .hl-page .hl-figure svg [stroke="#536271"] { stroke: var(--hj-muted); }
   html[data-theme="dark"] .hl-page .hl-figure svg [fill="#8b243d"] { fill: var(--hj-accent); }
 
-   /* =====================================================
-   FINAL DARK-MODE REFINEMENTS
-   ===================================================== */
-
-@media screen {
-
-  /* Accessible default AcademicPages buttons */
-  html:root[data-theme="dark"] {
-    --global-base-color: #315b84;
-    --global-toc-bg-color: var(--hj-surface);
-  }
+     /* =====================================================
+     FINAL DARK-MODE REFINEMENTS
+     ===================================================== */
 
   /* Table of contents */
   html[data-theme="dark"] .toc {
@@ -189,12 +182,4 @@ html:not([data-theme="dark"]) {
     background-color: var(--hj-raised);
     color: var(--hj-link);
   }
-
-  /* Statistical illustration: improved histogram contrast */
-  html[data-theme="dark"] .hl-page .hl-figure
-  svg [fill="#b8c9da"] {
-    fill: #7196ba;
-  }
-
-}
 }
