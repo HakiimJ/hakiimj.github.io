@@ -153,4 +153,48 @@ html:not([data-theme="dark"]) {
   html[data-theme="dark"] .hl-page .hl-figure svg [stroke="#245786"] { stroke: var(--hj-hover); }
   html[data-theme="dark"] .hl-page .hl-figure svg [stroke="#536271"] { stroke: var(--hj-muted); }
   html[data-theme="dark"] .hl-page .hl-figure svg [fill="#8b243d"] { fill: var(--hj-accent); }
+
+   /* =====================================================
+   FINAL DARK-MODE REFINEMENTS
+   ===================================================== */
+
+@media screen {
+
+  /* Accessible default AcademicPages buttons */
+  html:root[data-theme="dark"] {
+    --global-base-color: #315b84;
+    --global-toc-bg-color: var(--hj-surface);
+  }
+
+  /* Table of contents */
+  html[data-theme="dark"] .toc {
+    background-color: var(--hj-surface);
+    color: var(--hj-text);
+    border-color: var(--hj-border);
+  }
+
+  /* Table headings */
+  html[data-theme="dark"] thead {
+    background-color: var(--hj-raised);
+    color: var(--hj-heading);
+  }
+
+  /* Mobile sidebar dropdown */
+  html[data-theme="dark"] .author__urls::after {
+    border-color: var(--hj-bg) transparent;
+  }
+
+  /* Mobile navigation hover */
+  html[data-theme="dark"] .greedy-nav .hidden-links a:hover {
+    background-color: var(--hj-raised);
+    color: var(--hj-link);
+  }
+
+  /* Statistical illustration: improved histogram contrast */
+  html[data-theme="dark"] .hl-page .hl-figure
+  svg [fill="#b8c9da"] {
+    fill: #7196ba;
+  }
+
+}
 }
