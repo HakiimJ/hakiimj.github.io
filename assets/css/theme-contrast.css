@@ -1,0 +1,156 @@
+/* Hakiim's academic website — colour-only theme integration.
+   Load after main.css via _includes/head/custom.html.
+   AcademicPages controls html[data-theme="dark"]. No new JS required. */
+
+/* Improve the base theme's light-mode links without changing page layout. */
+html:not([data-theme="dark"]) {
+  --global-link-color: #245786;
+  --global-link-color-hover: #173e65;
+  --global-link-color-visited: #604579;
+  --global-fig-caption-color: #536271;
+  --global-text-color-light: #536271;
+}
+
+@media screen {
+  html:root[data-theme="dark"] {
+    color-scheme: dark;
+    --hj-bg: #20262e;
+    --hj-surface: #282f39;
+    --hj-raised: #303a46;
+    --hj-text: #e5eaf0;
+    --hj-heading: #f1f5fa;
+    --hj-muted: #b9c6d4;
+    --hj-link: #a5cff7;
+    --hj-hover: #d1e8ff;
+    --hj-visited: #d6bdf2;
+    --hj-border: #566477;
+    --hj-accent: #ffb4c1;
+    --hj-button: #a5cff7;
+    --hj-button-text: #142638;
+    --hj-focus: #f2cf83;
+
+    /* AcademicPages masthead, sidebar, footer, tables, code and links. */
+    --global-base-color: var(--hj-link);
+    --global-bg-color: var(--hj-bg);
+    --global-footer-bg-color: var(--hj-bg);
+    --global-border-color: var(--hj-border);
+    --global-dark-border-color: var(--hj-border);
+    --global-code-background-color: var(--hj-raised);
+    --global-code-text-color: var(--hj-text);
+    --global-fig-caption-color: var(--hj-muted);
+    --global-link-color: var(--hj-link);
+    --global-link-color-hover: var(--hj-hover);
+    --global-link-color-visited: var(--hj-visited);
+    --global-masthead-link-color: var(--hj-text);
+    --global-masthead-link-color-hover: var(--hj-link);
+    --global-text-color: var(--hj-text);
+    --global-text-color-light: var(--hj-muted);
+    --global-thead-color: var(--hj-raised);
+  }
+
+  /* Shared academic stylesheet and the Lab's inline stylesheet use the
+     same palette names. Higher specificity wins even if they load later. */
+  html[data-theme="dark"] :is(.ae-page, .ah-page, .hl-page) {
+    --navy: var(--hj-heading);
+    --blue: var(--hj-link);
+    --ink: var(--hj-text);
+    --muted: var(--hj-muted);
+    --line: var(--hj-border);
+    --pale: var(--hj-raised);
+    --paper: var(--hj-surface);
+    --accent: var(--hj-accent);
+    color: var(--ink);
+  }
+
+  html[data-theme="dark"] .archive:has(:is(.ae-page, .ah-page, .hl-page)) > .page__title {
+    color: var(--hj-muted);
+  }
+  html[data-theme="dark"] .archive:has(.ae-group) > .page__title {
+    color: var(--hj-heading);
+  }
+
+  /* Hero, research panels and news accordions: remove fixed white fills. */
+  html[data-theme="dark"] :is(.ae-page, .ah-page, .hl-page)
+    :is(.ah-hero, .sdsg-hero, .hl-hero, .ah-card, .sdsg-card,
+        .sdsg-person, .sdsg-domain, .ah-year, .sdsg-brand) {
+    background: var(--paper);
+    color: var(--ink);
+  }
+  html[data-theme="dark"] :is(.ae-page, .ah-page, .hl-page)
+    :is(.ah-feature, .ah-dark, .sdsg-feature, .sdsg-join, .hl-affiliation,
+        .hl-profile, .hl-join, .hl-figure, .ah-year > summary) {
+    background: var(--pale);
+    color: var(--ink);
+  }
+  html[data-theme="dark"] :is(.ae-page, .ah-page, .hl-page)
+    :is(.ah-tag, .sdsg-tag) {
+    background: var(--paper);
+    border-color: var(--line);
+    color: var(--muted);
+  }
+  html[data-theme="dark"] :is(.ae-page, .ah-page) :is(.ah-course, .ah-photo figcaption) .ah-tag {
+    background: transparent;
+    color: var(--blue);
+  }
+
+  /* The original Lab cards are open editorial rows. Keep them that way. */
+  html[data-theme="dark"] .hl-page :is(.hl-card, .hl-person, .hl-publication, .hl-event) {
+    background: transparent;
+    color: var(--ink);
+  }
+
+  html[data-theme="dark"] :is(.ae-page, .ah-page, .hl-page) a {
+    color: var(--blue);
+  }
+  html[data-theme="dark"] :is(.ae-page, .ah-page, .hl-page) a:hover {
+    color: var(--hj-hover);
+  }
+  html[data-theme="dark"] :is(.ae-page, .ah-page, .hl-page)
+    :is(.ah-btn, .sdsg-btn, .hl-btn) {
+    background: transparent;
+    border-color: var(--hj-link);
+    color: var(--hj-link);
+  }
+  html[data-theme="dark"] :is(.ae-page, .ah-page, .hl-page)
+    :is(.ah-btn, .sdsg-btn, .hl-btn):hover {
+    background: var(--hj-raised);
+    color: var(--hj-heading);
+  }
+  html[data-theme="dark"] :is(.ae-page, .ah-page, .hl-page)
+    :is(.ah-primary, .sdsg-btn-primary, .hl-primary) {
+    background: var(--hj-button);
+    border-color: var(--hj-button);
+    color: var(--hj-button-text);
+  }
+  html[data-theme="dark"] :is(.ae-page, .ah-page, .hl-page)
+    :is(.ah-primary, .sdsg-btn-primary, .hl-primary):hover {
+    background: var(--hj-hover);
+    border-color: var(--hj-hover);
+    color: var(--hj-button-text);
+  }
+  html[data-theme="dark"] :is(a, button, summary, input, select, textarea):focus-visible {
+    outline: 3px solid var(--hj-focus);
+    outline-offset: 4px;
+  }
+  html[data-theme="dark"] :is(.ae-page, .ah-page, .hl-page) :is(a, summary):focus-visible {
+    outline-color: var(--hj-focus);
+  }
+
+  /* Preserve official logo artwork; give it a neutral backing if transparent.
+     Photos, PDFs and other image pixels are not inverted or recoloured. */
+  html[data-theme="dark"] :is(.hl-brand, .sdsg-brand) img {
+    background-color: #ffffff;
+  }
+  html[data-theme="dark"] .hl-page .hl-profile img {
+    border-color: var(--hj-border);
+  }
+
+  /* Lab's inline SVG has literal light-mode colours. Only the schematic
+     is recoloured; unrelated SVG icons and logos remain untouched. */
+  html[data-theme="dark"] .hl-page .hl-figure svg [stroke="#dce2e8"] { stroke: var(--hj-border); }
+  html[data-theme="dark"] .hl-page .hl-figure svg [fill="#b8c9da"] { fill: #476682; }
+  html[data-theme="dark"] .hl-page .hl-figure svg [stroke="#fff"] { stroke: var(--hj-raised); }
+  html[data-theme="dark"] .hl-page .hl-figure svg [stroke="#245786"] { stroke: var(--hj-hover); }
+  html[data-theme="dark"] .hl-page .hl-figure svg [stroke="#536271"] { stroke: var(--hj-muted); }
+  html[data-theme="dark"] .hl-page .hl-figure svg [fill="#8b243d"] { fill: var(--hj-accent); }
+}
