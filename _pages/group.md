@@ -252,8 +252,6 @@ redirect_from:
 
 <section class="hl-section" id="lab-activities">
   <h2>Activities and academic engagement</h2>
-  <h3 class="hl-subhead">Seminars and research exchange</h3>
-  <article class="hl-event"><div class="hl-year"><time datetime="2026-12-15T15:00:00+08:00">15 Dec 2026</time></div><div><h3>SDSG Monthly Seminar Series 1</h3><p>3:00 pm · Department of Mathematics and Statistics, Universiti Putra Malaysia.</p><p>Organised by SDSG. Further details will be announced on the <a href="https://sdsg-upm.github.io/">SDSG website</a>.</p></div></article>
   <h3 class="hl-subhead">Research news</h3>
   <article class="hl-event"><div class="hl-year">2026</div><div><h3>Research funding in symbolic inference</h3><p>Two UPM research grants support federated symbolic statistical learning and adaptive composite-likelihood inference.</p></div></article>
   <article class="hl-event"><div class="hl-year">Feb–Apr 2026</div><div><h3>International Data Science Challenge</h3><p>An international student competition organised in collaboration with UPM and Indonesian universities. <a href="https://idsc2026.github.io/">Event website</a>.</p></div></article>
