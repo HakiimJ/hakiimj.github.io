@@ -31,5 +31,10 @@ redirect_from:
 </section>
 <section class="ah-section" id="beyond"><h2>Beyond academia</h2><div class="ah-feature"><h3>Running, coffee &amp; table tennis</h3><p>Outside work, I enjoy evening runs, a good flat white and the occasional game of table tennis.</p><a class="ah-link" href="{{ base_path }}/gallery/">Explore my memories →</a></div><blockquote class="ah-quote">“When I was young, I admired clever people. Now that I am old, I admire kind people.”<cite>— Abraham Joshua Heschel</cite></blockquote></section>
 <section class="ah-section" id="contact"><h2>Contact and collaboration</h2><div class="ah-dark"><h3>Research, teaching and collaboration</h3><p>I welcome enquiries from prospective students, researchers and collaborators.</p><div class="ah-actions"><a class="ah-btn ah-primary" href="mailto:ahmadhakiim@upm.edu.my">Email me</a><a class="ah-btn ah-outline" href="{{ base_path }}/lab/#lab-join">Research opportunities at Hakiim Lab</a></div></div><p class="ah-intro" style="margin-top:16px">For colleagues and collaborators: <a href="https://drive.google.com/drive/folders/1ALmGkdsYn2whATtXFG42tRSyscCsicuV?usp=drive_link">shared temporary files and resources</a>.</p></section>
+<section class="ah-section" id="ai-medical-imaging-test">
+  <div class="ah-actions">
+    <a class="ah-btn ah-primary" href="https://script.google.com/macros/s/AKfycbwEVYgttbHoN5p8oavjYdd3PL8qPRbqM2VkEKpF3Ms2xAZSXz41100vFVaoZv2UFjg9KQ/exec" target="_blank" rel="noopener noreferrer">AI Medical Imaging Test &rarr;</a>
+  </div>
+</section>
 <footer class="ah-footer"><span>Ahmad Hakiim Jamaluddin · Universiti Putra Malaysia</span><a href="mailto:ahmadhakiim@upm.edu.my">ahmadhakiim@upm.edu.my</a></footer>
 </div>
