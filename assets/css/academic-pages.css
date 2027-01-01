@@ -112,3 +112,12 @@
 @container (max-width:780px) {.ae-page .sdsg-three {grid-template-columns:1fr}.ae-page .sdsg-domain {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.ae-page .sdsg-domain-art {height:100%;min-height:140px}.ae-page .sdsg-feature{grid-template-columns:1fr}}
 @container (max-width:490px) {.ae-page :is(.ah-grid,.sdsg-grid,.sdsg-people,.sdsg-join-grid,.ah-gallery,.ah-facts,.sdsg-domain,.sdsg-feature){grid-template-columns:1fr}.ae-page .sdsg-domain-art{height:130px;min-height:0}.ae-page .ah-facts>div{border-right:0;border-bottom:1px solid var(--line)}.ae-page .ah-facts>div:last-child{border:0}.ae-page .ah-event{grid-template-columns:1fr;gap:4px}.ae-page :is(.ah-section,.sdsg-section){margin-top:30px}.ae-page .sdsg-join{padding:18px}.ae-page .sdsg-brand{gap:12px;padding-bottom:18px}.ae-page :is(.ah-hero,.sdsg-hero){padding-top:22px}.ae-page :is(.ah-hero,.sdsg-hero) h2{font-size:2rem}.ae-page .ah-timeline{padding:10px 12px}.ae-page :is(.ah-nav,.sdsg-nav){gap:8px 14px}}
 @media print {.ae-page :is(.ah-nav,.sdsg-nav,.ah-actions,.sdsg-actions,.ah-pdf){display:none}.ae-page :is(.ah-section,.sdsg-section){break-inside:auto}.ae-page :is(.ah-card,.sdsg-card,.sdsg-person,.ah-photo){break-inside:avoid}.ae-page{max-width:none;color:#000}}
+
+/* Compact personal homepage; preserve the existing editorial palette and typography. */
+.ae-page.ae-about .ah-section {margin-top:26px}
+.ae-page.ae-about .ah-section>h2 {font-size:clamp(1.35rem,2.4vw,1.65rem);padding-bottom:7px;margin-bottom:12px}
+.ae-page.ae-about .ah-grid {margin:6px 0 12px;gap:12px 24px}
+.ae-page.ae-about .ah-card {border-top:0;padding:3px 0 6px}
+.ae-page.ae-about .ah-hero {padding:22px 0 20px}
+.ae-page.ae-about .ah-footer {margin-top:26px}
+
