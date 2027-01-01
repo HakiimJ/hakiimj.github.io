@@ -80,6 +80,12 @@ redirect_from:
 @container (max-width:480px){.hl-page .hl-grid,.hl-page .hl-roster{grid-template-columns:1fr;}.hl-page .hl-section{margin-top:26px;}.hl-page .hl-nav{gap:8px 15px;}.hl-page .hl-event{grid-template-columns:76px minmax(0,1fr);gap:8px;}}
 @media(max-width:600px){.hl-page{font-size:15px;}.hl-page .hl-themes{grid-template-columns:1fr;}.hl-page .hl-grid,.hl-page .hl-roster{grid-template-columns:1fr;}.hl-page .hl-brand{gap:12px;}.hl-page h2{font-size:1.6rem;}}
 @media print{.hl-page .hl-nav{display:none;}.hl-page :is(.hl-card,.hl-person,.hl-publication){break-inside:avoid;}}
+
+.hl-page .hl-cohort{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px;padding:10px 0;border-top:1px solid var(--rule);}
+.hl-page .hl-cohort>.hl-year{padding-top:8px;}
+.hl-page .hl-cohort-members .hl-person{border-top:0;padding:6px 0 10px;}
+.hl-page .hl-cohort-members .hl-person+.hl-person{border-top:1px solid var(--rule);padding-top:10px;}
+@media(max-width:480px){.hl-page .hl-cohort{grid-template-columns:1fr;gap:2px;}}
 </style>
 
 <div class="hl-page" markdown="0">
@@ -127,43 +133,58 @@ redirect_from:
     <img src="{{ '/images/photo1.jpg' | relative_url }}" alt="Dr. Ahmad Hakiim Jamaluddin" loading="lazy">
     <div><p class="hl-note">Lab lead</p><h3>Dr. Ahmad Hakiim Jamaluddin</h3><p>Senior Lecturer in Statistics and Data Science<br>PhD in Mathematics and Statistics, UNSW Sydney</p><p><a href="{{ '/' | relative_url }}">Academic profile</a> · <a href="https://scholar.google.com/citations?user=F8M1UL8AAAAJ">Google Scholar</a> · <a href="mailto:ahmadhakiim@upm.edu.my">Email</a></p></div>
   </div>
-<details class="hl-disclosure" open><summary>Doctoral research <span class="hl-count">2</span></summary><div class="hl-roster"><article class="hl-person">
+<details class="hl-disclosure" open><summary>Doctoral research <span class="hl-count">2</span></summary><div class="hl-timeline">
+<div class="hl-cohort"><div class="hl-year">2026–202X</div><div class="hl-cohort-members"><article class="hl-person">
     <h4>Dr. Ferwahn Fairis Ab Karim</h4>
-    <p>Medicine and Health Sciences, UPM</p>
+    <p>Master in Community Health Science (Occupational Health), Universiti Kebangsaan Malaysia</p>
+    
     <p class="hl-meta">Co-supervision with Assoc. Prof. Dr. Mohd Rafee Baharudin</p>
-  </article><article class="hl-person">
+  </article></div></div>
+<div class="hl-cohort"><div class="hl-year">2027–202X</div><div class="hl-cohort-members"><article class="hl-person">
     <h4>Maitha Allawati</h4>
-    <p>Statistics, UPM</p>
-    <p class="hl-meta">Main supervisor</p>
+    <p>MSc Applied Statistics, Universiti Putra Malaysia</p>
     <p>Research focus: Deep learning.</p>
-  </article></div></details>
-<details class="hl-disclosure" open><summary>Master’s by research <span class="hl-count">4</span></summary><div class="hl-roster"><article class="hl-person"><h4>Md Shakib</h4><p>Statistics, UPM</p><p class="hl-meta">Co-supervision with Dr. Farid Zamani Che Rose</p><p>Research focus: Symbolic Data Analysis and Time Series Modelling.</p></article><article class="hl-person"><h4>Imaduddin Mohd Salleh</h4><p>MSc Statistics, UPM</p><p class="hl-meta">Main supervisor</p><p>Research focus: Symbolic Data Analysis and Data Science.</p></article><article class="hl-person"><h4>Irfan Azhan Mohd Azidan</h4><p>MSc Statistics, UPM</p><p class="hl-meta">Main supervisor</p><p>Research focus: Symbolic convolutional neural networks.</p></article><article class="hl-person"><h4>Adham Arif</h4><p>MSc Statistics, UPM</p><p class="hl-meta">Main supervisor</p><p>Research focus: Symbolic multivariate likelihood.</p></article></div></details>
-<details class="hl-disclosure"><summary>International research attachments <span class="hl-count">2</span></summary><div class="hl-roster"><article class="hl-person"><h4>Sheriff A. Bah</h4><p>MSc Mathematics (Intelligent Computing and Data Science), Universitas Brawijaya, Indonesia</p><p class="hl-meta">Research attachment · Co-supervision with Assoc. Prof. Dr. Syaiful Anam</p><p>Research focus: Margin behaviour and generalisation of support vector machines in high-dimensional settings.</p></article><article class="hl-person"><h4>Desy Lusiyanti</h4><p>PhD Mathematics (Intelligent Computing and Data Science), Universitas Brawijaya, Indonesia</p><p class="hl-meta">Research attachment · Co-supervision with Assoc. Prof. Dr. Syaiful Anam</p><p>Research focus: Imbalanced classification and deep learning.</p></article></div></details>
-<details class="hl-disclosure"><summary>Undergraduate honours research <span class="hl-count">6</span></summary><p class="hl-note">BSc (Hons) Statistics · Started 2026</p><div class="hl-roster"><article class="hl-person"><h4>Giridarkhanna A/L Vijay Khanna</h4><p>UPM, Malaysia</p></article><article class="hl-person"><h4>Kevin Clement</h4><p>UPM, Malaysia</p></article><article class="hl-person"><h4>Lochanna Sengottaiyan</h4><p>UPM, Malaysia</p></article><article class="hl-person"><h4>Sametha Sivalingam</h4><p>UPM, Malaysia</p></article><article class="hl-person"><h4>Arman Azad Shahrezad</h4><p>UPM, Malaysia</p></article><article class="hl-person"><h4>Bashiri Surya</h4><p>Universitas Airlangga, Indonesia</p></article></div></details>
-<details class="hl-disclosure"><summary>Research interns <span class="hl-count">3</span></summary><div class="hl-roster"><article class="hl-person">
-    <h4>Afdam Daniel Halid</h4>
-    <p>BSc (Hons) Mathematics, Universiti Teknologi Malaysia (UTM)</p>
-    <p class="hl-meta">Incoming research intern · 2027</p>
-  </article><article class="hl-person">
-    <h4>Maryam Mohamed</h4>
-    <p>Master of Artificial Intelligence, Monash University Malaysia</p>
-    <p class="hl-meta">Research intern</p>
-  </article><article class="hl-person">
-    <h4>Oluwafemi Ayoola</h4>
-    <p>BSc Statistics, Federal University of Agriculture, Nigeria</p>
-    <p class="hl-meta">Research intern</p>
-  </article></div></details>
-<details class="hl-disclosure"><summary>Alumni and completed research internships <span class="hl-count">3</span></summary><div class="hl-roster"><article class="hl-person"><h4>Muhammad Abbas</h4><p>Master’s in Statistics, UPM</p><p class="hl-meta">Completed · Co-supervision with Dr. Mohd Shafie Mustafa and Dr. Farid Zamani Che Rose</p></article><article class="hl-person">
+    <p class="hl-meta">Main supervisor</p>
+  </article></div></div>
+</div></details>
+<details class="hl-disclosure" open><summary>Master’s by research <span class="hl-count">5</span></summary><div class="hl-timeline">
+<div class="hl-cohort"><div class="hl-year">2024–2026</div><div class="hl-cohort-members"><article class="hl-person"><h4>Muhammad Abbas</h4><p>Research focus: Response surface methodology and data science.</p><p class="hl-meta">Completed · Co-supervision with Dr. Mohd Shafie Mustafa and Dr. Farid Zamani Che Rose</p></article></div></div>
+<div class="hl-cohort"><div class="hl-year">2026–202X</div><div class="hl-cohort-members"><article class="hl-person"><h4>Md Shakib</h4><p>Research focus: Symbolic Data Analysis and Time Series Modelling.</p><p class="hl-meta">Co-supervision with Dr. Farid Zamani Che Rose</p></article></div></div>
+<div class="hl-cohort"><div class="hl-year">2027–202X</div><div class="hl-cohort-members"><article class="hl-person"><h4>Imaduddin Mohd Salleh</h4><p>BSc (Hons) Physics, University of Edinburgh, UK</p><p>Research focus: Symbolic Data Analysis and Data Science.</p><p class="hl-meta">Main supervisor</p></article><article class="hl-person"><h4>Irfan Azhan Mohd Azidan</h4><p>BA Computer Science, Cornell University, USA</p><p>Research focus: Symbolic convolutional neural networks.</p><p class="hl-meta">Main supervisor</p></article><article class="hl-person"><h4>Adham Arif</h4><p>BSc Data Science, Artificial Intelligence and Intelligent Systems, University of Applied Sciences Düsseldorf, Germany</p><p>Research focus: Symbolic multivariate likelihood.</p><p class="hl-meta">Main supervisor</p></article></div></div>
+</div></details>
+<details class="hl-disclosure"><summary>International research attachments <span class="hl-count">2</span></summary><div class="hl-timeline">
+<div class="hl-cohort"><div class="hl-year">2026</div><div class="hl-cohort-members"><article class="hl-person"><h4>Sheriff A. Bah</h4><p>MSc Mathematics (Intelligent Computing and Data Science), Universitas Brawijaya, Indonesia</p><p class="hl-meta">Research attachment · Co-supervision with Assoc. Prof. Dr. Syaiful Anam</p><p>Research focus: Margin behaviour and generalisation of support vector machines in high-dimensional settings.</p></article><article class="hl-person"><h4>Desy Lusiyanti</h4><p>PhD Mathematics (Intelligent Computing and Data Science), Universitas Brawijaya, Indonesia</p><p class="hl-meta">Research attachment · Co-supervision with Assoc. Prof. Dr. Syaiful Anam</p><p>Research focus: Imbalanced classification and deep learning.</p></article></div></div>
+</div></details>
+<details class="hl-disclosure" open><summary>Undergraduate honours research <span class="hl-count">7</span></summary><div class="hl-timeline">
+<div class="hl-cohort"><div class="hl-year">2025</div><div class="hl-cohort-members"><article class="hl-person">
       <h4>Nur Zafnazuhani Jailani</h4>
       <p>Honours research, BSc (Hons) Statistics, UPM</p>
       <p class="hl-meta">Completed 2026</p>
-    </article><article class="hl-person">
+    </article></div></div>
+<div class="hl-cohort"><div class="hl-year">2026</div><div class="hl-cohort-members"><article class="hl-person"><h4>Giridarkhanna A/L Vijay Khanna</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Kevin Clement</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Lochanna Sengottaiyan</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Sametha Sivalingam</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Arman Azad Shahrezad</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Bashiri Surya</h4><p>BSc (Hons) Statistics · Universitas Airlangga, Indonesia</p></article></div></div>
+</div></details>
+<details class="hl-disclosure" open><summary>Research interns <span class="hl-count">4</span></summary><div class="hl-timeline">
+<div class="hl-cohort"><div class="hl-year">2026</div><div class="hl-cohort-members"><article class="hl-person">
       <h4>Nur Hanisah Wazir</h4>
       <p>BSc Data Science, University of Sheffield, UK</p>
       <p class="hl-meta">Research internship · Completed 2026</p>
       <p>Developed system: <a href="https://glaucoma-dashboard.streamlit.app/">Glaucoma Analytics Dashboard</a>.</p>
       <p><a href="https://www.linkedin.com/in/hanisahwazir/">LinkedIn</a></p>
-    </article></div></details>
+    </article></div></div>
+<div class="hl-cohort"><div class="hl-year">2027</div><div class="hl-cohort-members"><article class="hl-person">
+    <h4>Afdam Daniel Halid</h4>
+    <p>BSc (Hons) Mathematics, Universiti Teknologi Malaysia (UTM)</p>
+    <p class="hl-meta">Incoming research intern · 2027</p>
+  </article><article class="hl-person">
+    <h4>Oluwafemi Ayoola</h4>
+    <p>BSc Statistics, Federal University of Agriculture, Nigeria</p>
+    <p class="hl-meta">Research intern</p>
+  </article><article class="hl-person">
+    <h4>Maryam Mohamed</h4>
+    <p>Master of Artificial Intelligence, Monash University Malaysia</p>
+    <p class="hl-meta">Research intern</p>
+  </article></div></div>
+</div></details>
 </section>
 
 <section class="hl-section" id="lab-publications">
