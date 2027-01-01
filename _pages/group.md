@@ -156,7 +156,7 @@ redirect_from:
     <article class="hl-card"><p class="hl-meta">Geran Putra Khas · 2026–2028</p><h3>Federated Symbolic Statistical Learning for Privacy-preserving Electronic Health Records and Patient Monitoring</h3><p><strong>RM101,028</strong> · Principal investigator</p><p>Collaborators: UiTM, Hospital Dalat and Hospital Tengku Permaisuri Norashikin.</p></article>
     <article class="hl-card"><p class="hl-meta">Geran Putra Inisiatif Putra Muda · 2026–2028</p><h3>Adaptive Composite-Likelihood Symbolic Inference and Optimal Histogram Design for High-Dimensional Data</h3><p><strong>RM20,000</strong> · Principal investigator</p><p>Collaborator: Malaysian Meteorological Department.</p></article>
   </div>
-  <p style="margin-top:14px;"><a href="{{ '/' | relative_url }}#funding">Additional research and consultancy projects</a></p>
+  <p style="margin-top:14px;"><a href="{{ '/academic-record/' | relative_url }}#funding">Additional research and consultancy projects</a></p>
 </section>
 
 <section class="hl-section" id="lab-publications">
@@ -195,6 +195,8 @@ redirect_from:
     <article class="hl-person"><h4>Muhammad Abbas</h4><p>Statistics, UPM</p><p class="hl-meta">Co-supervision with Dr. Mohd Shafie Mustafa and Dr. Farid Zamani Che Rose</p></article>
     <article class="hl-person"><h4>Md Shakib</h4><p>Statistics, UPM</p><p class="hl-meta">Co-supervision with Dr. Farid Zamani Che Rose</p></article>
     <article class="hl-person"><h4>Imaduddin Mohd Salleh</h4><p>Incoming MSc Statistics candidate, UPM</p><p class="hl-meta">Commencing 2027</p><p class="hl-meta">BSc (Hons) Physics, University of Edinburgh, UK</p><p>Research focus: Developing symbolic deep learning for histogram-valued data.</p></article>
+    <article class="hl-person"><h4>Irfan Azhan Bin Mohd Azidan</h4><p>Incoming MSc Statistics (Data Science), UPM</p><p class="hl-meta">Expected commencement: March 2027 · BA Computer Science, Cornell University, USA</p><p>Research focus: Symbolic convolutional neural networks.</p></article>
+    <article class="hl-person"><h4>Adham Arif</h4><p>Incoming MSc Statistics (Data Science), UPM</p><p class="hl-meta">Expected commencement: March 2027 · BSc Data Science, Artificial Intelligence and Intelligent Systems, University of Applied Sciences Düsseldorf, Germany</p><p>Research focus: Symbolic multivariate likelihood.</p></article>
   </div>
   <h3 class="hl-subhead">International research attachments</h3>
   <div class="hl-grid">
@@ -256,7 +258,7 @@ redirect_from:
   <article class="hl-event"><div class="hl-year">2026</div><div><h3>Research funding in symbolic inference</h3><p>Two UPM research grants support federated symbolic statistical learning and adaptive composite-likelihood inference.</p></div></article>
   <article class="hl-event"><div class="hl-year">Feb–Apr 2026</div><div><h3>International Data Science Challenge</h3><p>An international student competition organised in collaboration with UPM and Indonesian universities. <a href="https://idsc2026.github.io/">Event website</a>.</p></div></article>
   <article class="hl-event"><div class="hl-year">2025</div><div><h3>X-CIPTA Silver Medal</h3><p>Collaborative healthcare innovation involving UNSW Sydney, Hospital Dalat and Universiti Putra Malaysia.</p></div></article>
-  <p style="margin-top:10px;"><a href="{{ '/' | relative_url }}#updates">More academic news</a></p>
+  <p style="margin-top:10px;"><a href="{{ '/academic-record/' | relative_url }}#updates">More academic news</a></p>
   <h3 class="hl-subhead">Knowledge exchange and professional engagement</h3>
   <div class="hl-grid">
     <article class="hl-card"><h4>National AI policy and strategy</h4><p>Education Sector Lead, AI Talent Working Group, National Artificial Intelligence Office, Ministry of Digital Malaysia (2025), contributing to AI talent development and AI literacy.</p></article>
@@ -305,3 +307,4 @@ redirect_from:
 
 <footer class="hl-footer"><span>Hakiim Lab · Universiti Putra Malaysia<br><a href="mailto:ahmadhakiim@upm.edu.my">ahmadhakiim@upm.edu.my</a></span><span><a href="https://sdsg-upm.github.io/">Statistical Data Science Group ↗</a> · <a href="#lab-heading">Back to top ↑</a></span></footer>
 </div>
+
