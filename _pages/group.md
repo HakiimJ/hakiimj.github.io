@@ -148,7 +148,7 @@ redirect_from:
   </article></div></div>
 </div></details>
 <details class="hl-disclosure" open><summary>Master’s by research <span class="hl-count">5</span></summary><div class="hl-timeline">
-<div class="hl-cohort"><div class="hl-year">2024–2026</div><div class="hl-cohort-members"><article class="hl-person"><h4>Muhammad Abbas</h4><p>Research focus: Response surface methodology and data science.</p><p class="hl-meta">Completed · Co-supervision with Dr. Mohd Shafie Mustafa and Dr. Farid Zamani Che Rose</p></article></div></div>
+<div class="hl-cohort"><div class="hl-year">2024–2026</div><div class="hl-cohort-members"><article class="hl-person"><h4>Muhammad Abbas</h4><p>Research focus: Response surface methodology and data science.</p><p class="hl-meta">Co-supervision with Dr. Mohd Shafie Mustafa and Dr. Farid Zamani Che Rose</p></article></div></div>
 <div class="hl-cohort"><div class="hl-year">2026–202X</div><div class="hl-cohort-members"><article class="hl-person"><h4>Md Shakib</h4><p>Research focus: Symbolic Data Analysis and Time Series Modelling.</p><p class="hl-meta">Co-supervision with Dr. Farid Zamani Che Rose</p></article></div></div>
 <div class="hl-cohort"><div class="hl-year">2027–202X</div><div class="hl-cohort-members"><article class="hl-person"><h4>Imaduddin Mohd Salleh</h4><p>BSc (Hons) Physics, University of Edinburgh, UK</p><p>Research focus: Symbolic Data Analysis and Data Science.</p><p class="hl-meta">Main supervisor</p></article><article class="hl-person"><h4>Irfan Azhan Mohd Azidan</h4><p>BA Computer Science, Cornell University, USA</p><p>Research focus: Symbolic convolutional neural networks.</p><p class="hl-meta">Main supervisor</p></article><article class="hl-person"><h4>Adham Arif</h4><p>BSc Data Science, Artificial Intelligence and Intelligent Systems, University of Applied Sciences Düsseldorf, Germany</p><p>Research focus: Symbolic multivariate likelihood.</p><p class="hl-meta">Main supervisor</p></article></div></div>
 </div></details>
@@ -159,7 +159,6 @@ redirect_from:
 <div class="hl-cohort"><div class="hl-year">2025</div><div class="hl-cohort-members"><article class="hl-person">
       <h4>Nur Zafnazuhani Jailani</h4>
       <p>Honours research, BSc (Hons) Statistics, UPM</p>
-      <p class="hl-meta">Completed 2026</p>
     </article></div></div>
 <div class="hl-cohort"><div class="hl-year">2026</div><div class="hl-cohort-members"><article class="hl-person"><h4>Giridarkhanna A/L Vijay Khanna</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Kevin Clement</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Lochanna Sengottaiyan</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Sametha Sivalingam</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Arman Azad Shahrezad</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Bashiri Surya</h4><p>BSc (Hons) Statistics · Universitas Airlangga, Indonesia</p></article></div></div>
 </div></details>
