@@ -137,13 +137,13 @@ redirect_from:
 <div class="hl-cohort"><div class="hl-year">2026–202X</div><div class="hl-cohort-members"><article class="hl-person">
     <h4>Dr. Ferwahn Fairis Ab Karim</h4>
     <p>Master in Community Health Science (Occupational Health), Universiti Kebangsaan Malaysia</p>
-    
+    <p>Research focus: Occupational health and machine learning.</p>
     <p class="hl-meta">Co-supervision with Assoc. Prof. Dr. Mohd Rafee Baharudin</p>
   </article></div></div>
 <div class="hl-cohort"><div class="hl-year">2027–202X</div><div class="hl-cohort-members"><article class="hl-person">
     <h4>Maitha Allawati</h4>
     <p>MSc Applied Statistics, Universiti Putra Malaysia</p>
-    <p>Research focus: Deep learning.</p>
+    <p>Research focus: Statistical deep learning.</p>
     <p class="hl-meta">Main supervisor</p>
   </article></div></div>
 </div></details>
