@@ -167,22 +167,18 @@ redirect_from:
 <div class="hl-cohort"><div class="hl-year">2026</div><div class="hl-cohort-members"><article class="hl-person">
       <h4>Nur Hanisah Wazir</h4>
       <p>BSc Data Science, University of Sheffield, UK</p>
-      <p class="hl-meta">Research internship · Completed 2026</p>
       <p>Developed system: <a href="https://glaucoma-dashboard.streamlit.app/">Glaucoma Analytics Dashboard</a>.</p>
       <p><a href="https://www.linkedin.com/in/hanisahwazir/">LinkedIn</a></p>
     </article></div></div>
 <div class="hl-cohort"><div class="hl-year">2027</div><div class="hl-cohort-members"><article class="hl-person">
     <h4>Afdam Daniel Halid</h4>
     <p>BSc (Hons) Mathematics, Universiti Teknologi Malaysia (UTM)</p>
-    <p class="hl-meta">Incoming research intern · 2027</p>
   </article><article class="hl-person">
     <h4>Oluwafemi Ayoola</h4>
     <p>BSc Statistics, Federal University of Agriculture, Nigeria</p>
-    <p class="hl-meta">Research intern</p>
   </article><article class="hl-person">
     <h4>Maryam Mohamed</h4>
     <p>Master of Artificial Intelligence, Monash University Malaysia</p>
-    <p class="hl-meta">Research intern</p>
   </article></div></div>
 </div></details>
 </section>
