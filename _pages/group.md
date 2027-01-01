@@ -158,7 +158,7 @@ redirect_from:
 <details class="hl-disclosure" open><summary>Undergraduate honours research <span class="hl-count">7</span></summary><div class="hl-timeline">
 <div class="hl-cohort"><div class="hl-year">2025</div><div class="hl-cohort-members"><article class="hl-person">
       <h4>Nur Zafnazuhani Jailani</h4>
-      <p>Honours research, BSc (Hons) Statistics, UPM</p>
+      <p>BSc (Hons) Statistics, UPM, Malaysia</p>
     </article></div></div>
 <div class="hl-cohort"><div class="hl-year">2026</div><div class="hl-cohort-members"><article class="hl-person"><h4>Giridarkhanna A/L Vijay Khanna</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Kevin Clement</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Lochanna Sengottaiyan</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Sametha Sivalingam</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Arman Azad Shahrezad</h4><p>BSc (Hons) Statistics, UPM, Malaysia</p></article><article class="hl-person"><h4>Bashiri Surya</h4><p>BSc (Hons) Statistics · Universitas Airlangga, Indonesia</p></article></div></div>
 </div></details>
