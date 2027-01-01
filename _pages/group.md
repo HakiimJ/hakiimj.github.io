@@ -193,10 +193,10 @@ redirect_from:
   <h3 class="hl-subhead">Master’s by research</h3>
   <div class="hl-grid">
     <article class="hl-person"><h4>Muhammad Abbas</h4><p>Statistics, UPM</p><p class="hl-meta">Co-supervision with Dr. Mohd Shafie Mustafa and Dr. Farid Zamani Che Rose</p></article>
-    <article class="hl-person"><h4>Md Shakib</h4><p>Statistics, UPM</p><p class="hl-meta">Co-supervision with Dr. Farid Zamani Che Rose</p></article>
-    <article class="hl-person"><h4>Imaduddin Mohd Salleh</h4><p>Incoming MSc Statistics candidate, UPM</p><p class="hl-meta">Commencing 2027</p><p class="hl-meta">BSc (Hons) Physics, University of Edinburgh, UK</p><p>Research focus: Developing symbolic deep learning for histogram-valued data.</p></article>
-    <article class="hl-person"><h4>Irfan Azhan Bin Mohd Azidan</h4><p>Incoming MSc Statistics (Data Science), UPM</p><p class="hl-meta">Expected commencement: March 2027 · BA Computer Science, Cornell University, USA</p><p>Research focus: Symbolic convolutional neural networks.</p></article>
-    <article class="hl-person"><h4>Adham Arif</h4><p>Incoming MSc Statistics (Data Science), UPM</p><p class="hl-meta">Expected commencement: March 2027 · BSc Data Science, Artificial Intelligence and Intelligent Systems, University of Applied Sciences Düsseldorf, Germany</p><p>Research focus: Symbolic multivariate likelihood.</p></article>
+    <article class="hl-person"><h4>Md Shakib</h4><p>Statistics, UPM</p><p class="hl-meta">Co-supervision with Dr. Farid Zamani Che Rose</p><p>Research focus: Symbolic Data Analysis and Time Series Modelling.</p></article>
+    <article class="hl-person"><h4>Imaduddin Mohd Salleh</h4><p>MSc Statistics, UPM</p><p class="hl-meta">Main supervisor</p><p>Research focus: Symbolic Data Analysis and Data Science.</p></article>
+    <article class="hl-person"><h4>Irfan Azhan Mohd Azidan</h4><p>MSc Statistics, UPM</p><p class="hl-meta">Main supervisor</p><p>Research focus: Symbolic Data Analysis and Data Science.</p></article>
+    <article class="hl-person"><h4>Adham Arif</h4><p>MSc Statistics, UPM</p><p class="hl-meta">Main supervisor</p><p>Research focus: Symbolic Data Analysis and Data Science.</p></article>
   </div>
   <h3 class="hl-subhead">International research attachments</h3>
   <div class="hl-grid">
