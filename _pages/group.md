@@ -185,8 +185,7 @@ redirect_from:
   </article>
   <article class="hl-person">
     <h4>Maitha Allawati</h4>
-    <p>Incoming PhD Statistics student, UPM</p>
-    <p class="hl-meta">Commencing 2027</p><p class="hl-meta">MSc Applied Statistics, UPM</p>
+    <p>Statistics, UPM</p>
     <p>Research focus: Deep learning.</p>
   </article>
 </div>
